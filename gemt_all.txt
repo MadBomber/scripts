@@ -2,13 +2,12 @@
 Ascii85                                 Ascii85 encoder/decoder
                                         |__ https://github.com/DataWraith/ascii85gem/
 
-CFPropertyList                          Read, write and manipulate both binary and XML property lists as defined by
-                                        |   apple
+CFPropertyList                          Read, write and manipulate both binary and XML property lists as defined by apple
                                         |__ http://github.com/ckruse/CFPropertyList
 
-ParseTree                               ParseTree is a C extension (using RubyInline) that extracts the parse tree for
-                                        |   an entire class or a specific method and returns it as a s-expression (aka
-                                        |   sexp) using ruby's arrays, strings, symbols, and integers
+ParseTree                               ParseTree is a C extension (using RubyInline) that extracts the parse tree for an
+                                        |   entire class or a specific method and returns it as a s-expression (aka sexp) using
+                                        |   ruby's arrays, strings, symbols, and integers
                                         |__ https://github.com/seattlerb/parsetree
 
 RubyInline                              Inline allows you to write foreign code within your ruby code
@@ -17,8 +16,7 @@ RubyInline                              Inline allows you to write foreign code 
 RubyToC                                 Ruby (subset) to C translator.
                                         |__ http://rubyforge.org/projects/ruby2c/
 
-ZenTest                                 ZenTest provides 4 different tools: zentest, unit_diff, autotest, and
-                                        |   multiruby
+ZenTest                                 ZenTest provides 4 different tools: zentest, unit_diff, autotest, and multiruby
                                         |__ https://github.com/seattlerb/zentest
 
 a2a                                     Implementation of the A2A (Agent2Agent) protocol.
@@ -182,12 +180,12 @@ activematrix                            Rails-native Matrix SDK for building mul
 activemodel                             A toolkit for building modeling frameworks (part of Rails).
                                         |__ http://www.rubyonrails.org
 
-activemodel-serializers-xml             XML serialization for your Active Model objects and Active Record models -
-                                        |   extracted from Rails
+activemodel-serializers-xml             XML serialization for your Active Model objects and Active Record models - extracted
+                                        |   from Rails
                                         |__ http://github.com/rails/activemodel-serializers-xml
 
-activeproject                           A standardized Ruby interface for multiple project management APIs (Jira,
-                                        |   Basecamp, Trello, etc.).
+activeproject                           A standardized Ruby interface for multiple project management APIs (Jira, Basecamp,
+                                        |   Trello, etc.).
                                         |__ https://github.com/seuros/active_project
 
 activerecord                            Object-relational mapper framework (part of Rails).
@@ -211,16 +209,16 @@ activeresource                          REST modeling framework (part of Rails).
 activestorage                           Local and cloud file storage framework.
                                         |__ https://rubyonrails.org
 
-activesupport                           A toolkit of support libraries and Ruby core extensions extracted from the
-                                        |   Rails framework.
+activesupport                           A toolkit of support libraries and Ruby core extensions extracted from the Rails
+                                        |   framework.
                                         |__ http://www.rubyonrails.org
 
-acts_as_list                            A gem adding sorting, reordering capabilities to an active_record model,
-                                        |   allowing it to act as a list
+acts_as_list                            A gem adding sorting, reordering capabilities to an active_record model, allowing it
+                                        |   to act as a list
                                         |__ https://github.com/brendon/acts_as_list
 
-acts_as_paranoid                        Active Record plugin which allows you to hide and restore records without
-                                        |   actually deleting them.
+acts_as_paranoid                        Active Record plugin which allows you to hide and restore records without actually
+                                        |   deleting them.
                                         |__ https://github.com/ActsAsParanoid/acts_as_paranoid
 
 acts_as_recursive_tree                  Drop in replacement for acts_as_tree but using recursive queries
@@ -250,8 +248,7 @@ after_commit_everywhere                 Executes code after database commit wher
 agent-context                           Install and manage context files and skills from Ruby gems.
                                         |__ https://github.com/ioquatix/agent-context
 
-agent-lock                              Advisory locks to prevent race conditions and general mayhem when multiple AI
-                                        |   agents unknowinly modify the same souce three.
+agent-lock                              Advisory file and directory locks for AI coding agents sharing a checkout or a branch.
                                         |__ https://github.com/kigster/agent-lock
 
 agent2agent                             Agent2Agent protocol
@@ -266,8 +263,7 @@ agent_c                                 Batch processing for pipelines of steps 
 agent_ferrum                            Browser automation library optimized for AI agents
                                         |__ https://github.com/Alqemist-labs/agent_ferrum
 
-agent_skill_parser                      Parse agent skill files with YAML frontmatter and markdown body for agent/AI
-                                        |   systems
+agent_skill_parser                      Parse agent skill files with YAML frontmatter and markdown body for agent/AI systems
                                         |__ https://github.com/lucianghinda/agent_skill_parser
 
 agent_skills                            Ruby implementation of the Agent Skills open standard
@@ -276,8 +272,8 @@ agent_skills                            Ruby implementation of the Agent Skills 
 agent_skills_configurations             Unified interface for discovering AI coding agent skill paths
                                         |__ https://github.com/lucianghinda/agent_skills_configurations
 
-agentd                                  Ruby client and CLI for agentd.link — agent identity, messaging, tasks,
-                                        |   memory, and payments
+agentd                                  Ruby client and CLI for agentd.link — agent identity, messaging, tasks, memory, and
+                                        |   payments
                                         |__ https://agentd.link
 
 agentf                                  Ruby multi-agent workflow engine with Redis memory
@@ -289,8 +285,7 @@ agentic                                 An AI Agent builder and orchestrator
 agents_skill_vault                      A Ruby gem for managing AI agent skills from GitHub repositories.
                                         |__ https://github.com/lucianghinda/agents_skill_vault
 
-agile_rails                             'AgileRails: Agile business application development tool and CMS for Ruby on
-                                        |   Rails'
+agile_rails                             'AgileRails: Agile business application development tool and CMS for Ruby on Rails'
                                         |__ https://agile-rails.com
 
 ahoy_matey                              Simple, powerful, first-party analytics for Rails
@@ -305,16 +300,14 @@ ai-engine                               The fastest way to get AI Assistants int
 ai_client                               A generic AI Client for many providers
                                         |__ https://github.com/MadBomber/ai_client
 
-ai_guardrails                           'AiGuardrails: Schema validation and safety layer for AI-generated output in
-                                        |   Ruby'
+ai_guardrails                           'AiGuardrails: Schema validation and safety layer for AI-generated output in Ruby'
                                         |__ https://github.com/logicbunchhq/ai_guardrails
 
 ai_screen_analyzer                      Rails helper gem para analisar telas com IA usando GPT-4V
                                         |__ https://github.com/mcfox/ai_screen_analyzer
 
-aia                                     'Command-line AI assistant: Markdown prompts with directives, ERB and shell,
-                                        |   chat with crews of robots, MCP servers, and any RubyLLM provider including
-                                        |   coding-agent CLIs.'
+aia                                     'Command-line AI assistant: Markdown prompts with directives, ERB and shell, chat with
+                                        |   crews of robots, MCP servers, and any RubyLLM provider including coding-agent CLIs.'
                                         |__ https://github.com/MadBomber/aia
 
 aias                                    Schedule AIA prompts as cron jobs — no config file, just frontmatter
@@ -335,8 +328,7 @@ airb                                    CLI-based programming agent for Ruby wit
 airbrussh                               Airbrussh pretties up your SSHKit and Capistrano output
                                         |__ https://github.com/mattbrictson/airbrussh
 
-aircana                                 CLI for creating and managing Claude Code plugins with per-agent knowledge
-                                        |   bases
+aircana                                 CLI for creating and managing Claude Code plugins with per-agent knowledge bases
                                         |__ https://github.com/westonkd/aircana
 
 ak47                                    Reload anything
@@ -357,8 +349,8 @@ algolia_html_extractor                  Convert HTML content into Algolia record
 algoliasearch                           A simple Ruby client for the algolia.com REST API
                                         |__ https://github.com/algolia/algoliasearch-client-ruby
 
-alias                                   Creates, manages and saves aliases for class methods, instance methods,
-                                        |   constants, delegated methods and more.
+alias                                   Creates, manages and saves aliases for class methods, instance methods, constants,
+                                        |   delegated methods and more.
                                         |__ http://tagaholic.me/alias/
 
 amatch                                  Approximate String Matching library
@@ -376,8 +368,7 @@ amq-protocol                            AMQP 0.9.1 encoding & decoding library.
 anbt-sql-formatter                      A tool for SQL formatting written in Ruby.
                                         |__ https://github.com/sonota88/anbt-sql-formatter
 
-annotate                                Annotates Rails Models, routes, fixtures, and others based on the database
-                                        |   schema.
+annotate                                Annotates Rails Models, routes, fixtures, and others based on the database schema.
                                         |__ https://github.com/ctran/annotate_models
 
 annotaterb                              A gem for generating annotations for Rails projects.
@@ -392,8 +383,8 @@ ansi                                    ANSI at your fingertips!
 anthropic                               Anthropic API + Ruby! \U0001F916\U0001F30C
                                         |__ https://github.com/alexrudall/anthropic
 
-any_login                               AnyLogin is created to speedup development process and allow developer's
-                                        |   quickly login as any user in DB.
+any_login                               AnyLogin is created to speedup development process and allow developer's quickly login
+                                        |   as any user in DB.
                                         |__ https://github.com/igorkasyanchuk
 
 anycable-core                           Ruby SDK for AnyCable, an open-source realtime server for reliable two-way
@@ -433,8 +424,8 @@ archspec                                Architecture linter for Ruby and Rails.
 arel                                    Arel Really Exasperates Logicians Arel is a SQL AST manager for Ruby
                                         |__ https://github.com/rails/arel
 
-array_include_methods                   Array#include_all?, Array#include_any?, and other methods missing from basic
-                                        |   Ruby Array API
+array_include_methods                   Array#include_all?, Array#include_any?, and other methods missing from basic Ruby
+                                        |   Array API
                                         |__ http://github.com/AndyObtiva/array_include_methods
 
 arrayfields                             arrayfields
@@ -467,8 +458,7 @@ async                                   A concurrency framework for Ruby.
 async-cable                             An asynchronous adapter for ActionCable.
                                         |__ https://rubygems.org/gems/async-cable
 
-async-container                         Abstract container-based parallelism using threads and processes where
-                                        |   appropriate.
+async-container                         Abstract container-based parallelism using threads and processes where appropriate.
                                         |__ https://github.com/socketry/async-container
 
 async-container-supervisor              A supervisor for managing multiple container processes.
@@ -666,8 +656,7 @@ bcrypt                                  OpenBSD's bcrypt() password hashing algo
 bcrypt_pbkdf                            OpenBSD's bcrypt_pbkdf (a variant of PBKDF2 with bcrypt-based PRF)
                                         |__ https://github.com/net-ssh/bcrypt_pbkdf-ruby
 
-behavior_machines                       Behavior trees with explicit halt semantics, on the behavior-machines Rust
-                                        |   core
+behavior_machines                       Behavior trees with explicit halt semantics, on the behavior-machines Rust core
                                         |__ https://github.com/seuros/behavior_machines
 
 benchmark                               a performance benchmarking library
@@ -697,9 +686,8 @@ bible_parser                            Library for parsing the bible in various
 bible_ref                               Bible reference parser
                                         |__ https://github.com/seven1m/bible_ref
 
-bidi2pdf                                A Ruby gem that generates PDFs from web pages using Chrome's BiDi protocol,
-                                        |   providing high-quality PDF documents from any URL with full support for modern
-                                        |   web features.
+bidi2pdf                                A Ruby gem that generates PDFs from web pages using Chrome's BiDi protocol, providing
+                                        |   high-quality PDF documents from any URL with full support for modern web features.
                                         |__ https://github.com/dieter-medium/bidi2pdf
 
 bigdecimal                              Arbitrary-precision decimal floating-point number library.
@@ -717,8 +705,11 @@ binding.repl                            "binding.pry" for every ruby repl
 binding_of_caller                       Retrieve the binding of a method's caller, or further up the stack.
                                         |__ https://github.com/banister/binding_of_caller
 
-blazer                                  Explore your data with SQL. Easily create charts and dashboards, and share
-                                        |   them with your team.
+bio                                     Bioinformatics library
+                                        |__ http://bioruby.org/
+
+blazer                                  Explore your data with SQL. Easily create charts and dashboards, and share them with
+                                        |   your team.
                                         |__ https://github.com/ankane/blazer
 
 blazer-ai                               AI-powered SQL generation for Blazer
@@ -730,15 +721,15 @@ blueprinter                             Simple Fast Declarative Serialization Li
 bmg                                     Bmg is Alf's successor.
                                         |__ https://github.com/enspirit/bmg
 
-bond                                    'Mission: Easy custom autocompletion for arguments, methods and beyond.
-                                        |   Accomplished for irb and any other readline-like console environments.'
+bond                                    'Mission: Easy custom autocompletion for arguments, methods and beyond. Accomplished
+                                        |   for irb and any other readline-like console environments.'
                                         |__ http://tagaholic.me/bond/
 
 bootsnap                                Boot large ruby/rails apps faster
                                         |__ https://github.com/rails/bootsnap
 
-boson                                   A command/task framework similar to rake and thor that opens your ruby
-                                        |   universe to the commandline and irb.
+boson                                   A command/task framework similar to rake and thor that opens your ruby universe to the
+                                        |   commandline and irb.
                                         |__ http://tagaholic.me/boson/
 
 botrytis                                LLM-powered fuzzy matching for your cucumber steps
@@ -751,34 +742,29 @@ boxcars                                 Boxcars is a gem that enables you to cre
 brakeman                                Security vulnerability scanner for Ruby on Rails.
                                         |__ https://brakemanscanner.org
 
-breadcrumbs_on_rails                    A simple Ruby on Rails plugin for creating and managing a breadcrumb
-                                        |   navigation
+breadcrumbs_on_rails                    A simple Ruby on Rails plugin for creating and managing a breadcrumb navigation
                                         |__ https://simonecarletti.com/code/breadcrumbs_on_rails
 
 breaker_machines                        Circuit breakers over a native Rust core, with a runtime that guards blocks
                                         |__ https://github.com/seuros/breaker_machines
 
-bridgetown                              A next-generation, progressive site generator & fullstack framework, powered
-                                        |   by Ruby
+bridgetown                              A next-generation, progressive site generator & fullstack framework, powered by Ruby
                                         |__ https://www.bridgetownrb.com
 
-bridgetown-builder                      A Bridgetown plugin to provide a sophisticated DSL for writing plugins at a
-                                        |   higher level of abstraction.
+bridgetown-builder                      A Bridgetown plugin to provide a sophisticated DSL for writing plugins at a higher
+                                        |   level of abstraction.
                                         |__ https://github.com/bridgetownrb/bridgetown/tree/main/bridgetown-builder
 
-bridgetown-core                         A next-generation, progressive site generator & fullstack framework, powered
-                                        |   by Ruby
+bridgetown-core                         A next-generation, progressive site generator & fullstack framework, powered by Ruby
                                         |__ https://www.bridgetownrb.com
 
 bridgetown-feed                         A Bridgetown plugin to generate an Atom feed of your Bridgetown posts
                                         |__ https://github.com/bridgetownrb/bridgetown-feed
 
-bridgetown-foundation                   Ruby language extensions and other utilities useful for the Bridgetown
-                                        |   ecosystem
+bridgetown-foundation                   Ruby language extensions and other utilities useful for the Bridgetown ecosystem
                                         |__ https://github.com/bridgetownrb/bridgetown/tree/main/bridgetown-foundation
 
-bridgetown-paginate                     A Bridgetown plugin to add pagination support for posts and collection
-                                        |   indices.
+bridgetown-paginate                     A Bridgetown plugin to add pagination support for posts and collection indices.
                                         |__ https://github.com/bridgetownrb/bridgetown/tree/main/bridgetown-paginate
 
 bridgetown-quick-search                 A component for Bridgetown sites which performs search queries with Lunr.js.
@@ -800,8 +786,7 @@ brotli                                  Ruby bindings for Brotli compression
 browser                                 Do some browser detection with Ruby.
                                         |__ https://github.com/fnando/browser
 
-browserctl                              Persistent browser automation daemon and CLI for AI agents and developer
-                                        |   workflows
+browserctl                              Persistent browser automation daemon and CLI for AI agents and developer workflows
                                         |__ https://github.com/patrick204nqh/browserctl
 
 brunch                                  Isolated development environments for Git branches and worktrees
@@ -864,8 +849,8 @@ canary_machines                         Sequential canary analysis with stated e
 cancancan                               Simple authorization solution for Rails.
                                         |__ https://github.com/CanCanCommunity/cancancan
 
-canon                                   Canonicalization, formatting and comparison library for serialization formats
-                                        |   (XML, HTML, JSON, YAML)
+canon                                   Canonicalization, formatting and comparison library for serialization formats (XML,
+                                        |   HTML, JSON, YAML)
                                         |__ https://github.com/lutaml/canon
 
 canvas_erd                              Edit Rails ERD diagrams on an interactive canvas
@@ -874,8 +859,8 @@ canvas_erd                              Edit Rails ERD diagrams on an interactiv
 capistrano                              Capistrano - Welcome to easy deployment with Ruby over SSH
                                         |__ https://capistranorb.com/
 
-capybara                                Capybara aims to simplify the process of integration testing Rack
-                                        |   applications, such as Rails, Sinatra or Merb
+capybara                                Capybara aims to simplify the process of integration testing Rack applications, such
+                                        |   as Rails, Sinatra or Merb
                                         |__ https://github.com/teamcapybara/capybara
 
 capybara-mechanize                      RackTest driver for Capybara with remote request support
@@ -890,12 +875,11 @@ capybara-thruster                       Example description
 caracal                                 Fast, professional Microsoft Word (docx) writer for Ruby.
                                         |__ https://github.com/urvin-compliance/caracal
 
-carbon_fiber                            High-performance Ruby Fiber Scheduler backed by Zig with libxev. Pure Ruby and
-                                        |   gem async.
+carbon_fiber                            High-performance Ruby Fiber Scheduler backed by Zig with libxev. Pure Ruby and gem
+                                        |   async.
                                         |__ https://github.com/yaroslav/carbon_fiber
 
-cardinal-ai                             A Kanban board where dragging a card to In Progress hires an AI agent to do
-                                        |   the task.
+cardinal-ai                             A Kanban board where dragging a card to In Progress hires an AI agent to do the task.
                                         |__ https://github.com/palamedes/cardinal
 
 carrot-top                              A Ruby library for querying the RabbitMQ Management API
@@ -907,8 +891,7 @@ carton                                  Real boundaries for Ruby
 case_transform                          CaseTransform-0.2
                                         |__ https://github.com/NullVoxPopuli/case_transform
 
-causal_machines                         Fixed-membership version vectors and causal-delivery readiness with a native
-                                        |   Rust core
+causal_machines                         Fixed-membership version vectors and causal-delivery readiness with a native Rust core
                                         |__ https://github.com/seuros/causal_machines
 
 caxlsx                                  Excel OOXML (xlsx) with charts, styles, images and autowidth columns.
@@ -935,8 +918,7 @@ cgi                                     Support for the Common Gateway Interface
 chaos                                   To be announced.
                                         |__ https://rubygems.org/gems/chaos
 
-chaos_to_the_rescue                     Safe-by-default LLM-powered method generation and Rails error rescue
-                                        |   suggestions
+chaos_to_the_rescue                     Safe-by-default LLM-powered method generation and Rails error rescue suggestions
                                         |__ https://github.com/codenamev/chaos_to_the_rescue
 
 character_set                           Build, read, write and compare sets of Unicode codepoints.
@@ -963,8 +945,8 @@ chef-winrm-elevated                     Ruby library for running commands as ele
 chef-winrm-fs                           WinRM File System
                                         |__ http://github.com/WinRb/winrm-fs
 
-childprocess                            A simple and reliable solution for controlling external programs running in
-                                        |   the background on any Ruby / OS combination.
+childprocess                            A simple and reliable solution for controlling external programs running in the
+                                        |   background on any Ruby / OS combination.
                                         |__ https://github.com/enkessler/childprocess
 
 choice                                  Choice is a command line option parser.
@@ -979,8 +961,7 @@ chromedriver-binary                     Automatically downloads and installs Chr
 chronic                                 Natural language date/time parsing.
                                         |__ http://github.com/mojombo/chronic
 
-chrono_machines                         Exponential, constant and Fibonacci backoff with jitter, over a native Rust
-                                        |   core.
+chrono_machines                         Exponential, constant and Fibonacci backoff with jitter, over a native Rust core.
                                         |__ https://github.com/seuros/chrono_machines
 
 chunker-ruby                            Text chunking/splitting library for Ruby, designed for RAG pipelines
@@ -992,8 +973,8 @@ chunky_png                              Pure ruby library for read/write, chunk-
 churn                                   Providing additional churn metrics over the original metric_fu churn
                                         |__ http://github.com/danmayer/churn
 
-cia                                     Audit model events like update/create/delete + attribute changes + group them
-                                        |   by transaction, in normalized table layout for easy query access.
+cia                                     Audit model events like update/create/delete + attribute changes + group them by
+                                        |   transaction, in normalized table layout for easy query access.
                                         |__ https://github.com/grosser/cia
 
 citrus                                  Parsing Expressions for Ruby
@@ -1019,8 +1000,7 @@ classifier                              Text classification with Bayesian, LSI, 
                                         |   vectorization.
                                         |__ https://rubyclassifier.com
 
-classifier-reborn                       A general classifier module to allow Bayesian and other types of
-                                        |   classifications.
+classifier-reborn                       A general classifier module to allow Bayesian and other types of classifications.
                                         |__ https://jekyll.github.io/classifier-reborn/
 
 claude-agent-sdk                        Unofficial Ruby SDK for Claude Agent, with Rails integration
@@ -1038,12 +1018,11 @@ claude_code_slash_commands              A tool for distributing Claude Code slas
 claude_console                          Pair with Claude Code in your Rails console
                                         |__ https://github.com/bborn/claude_console
 
-claude_memory                           Long-term memory for Claude Code — architecture recall, convention
-                                        |   enforcement, decision tracking
+claude_memory                           Long-term memory for Claude Code — architecture recall, convention enforcement,
+                                        |   decision tracking
                                         |__ https://github.com/codenamev/claude_memory
 
-claude_swarm                            Orchestrate multiple Claude Code instances as a collaborative AI development
-                                        |   team
+claude_swarm                            Orchestrate multiple Claude Code instances as a collaborative AI development team
                                         |__ https://github.com/parruda/claude-swarm
 
 clee                                    `clee` is a tiny, 0 dependency, DSL for building über clean CLIs in Ruby
@@ -1112,8 +1091,8 @@ cogger                                  A customizable and feature rich logger.
 cohere-ai                               Interact with Cohere AI.
                                         |__ https://github.com/gbaptista/cohere-ai
 
-color                                   Color is a Ruby library to provide RGB, CMYK, HSL, and other color space
-                                        |   manipulation support to applications that require it
+color                                   Color is a Ruby library to provide RGB, CMYK, HSL, and other color space manipulation
+                                        |   support to applications that require it
                                         |__ https://github.com/halostatue/color
 
 colorator                               Colorize your text in the terminal.
@@ -1155,8 +1134,8 @@ complex_config                          configuration library
 concise_errors                          Minimal Rails error pages tuned for AI agents and compact debugging.
                                         |__ https://github.com/obie/concise_errors
 
-concurrent-ruby                         Modern concurrency tools for Ruby. Inspired by Erlang, Clojure, Scala,
-                                        |   Haskell, F#, C#, Java, and classic concurrency patterns.
+concurrent-ruby                         Modern concurrency tools for Ruby. Inspired by Erlang, Clojure, Scala, Haskell, F#,
+                                        |   C#, Java, and classic concurrency patterns.
                                         |__ http://www.concurrent-ruby.com
 
 concurrent-ruby-edge                    Edge features and additions to the concurrent-ruby gem.
@@ -1192,8 +1171,8 @@ constant_resolver                       Statically resolve any ruby constant
 containable                             A thread-safe dependency injection container.
                                         |__ https://alchemists.io/projects/containable
 
-content_disposition                     Ruby gem to create HTTP Content-Disposition headers with proper
-                                        |   escaping/encoding of filenames
+content_disposition                     Ruby gem to create HTTP Content-Disposition headers with proper escaping/encoding of
+                                        |   filenames
                                         |__ https://github.com/shrinerb/content_disposition
 
 context.dev                             Ruby library to access the Context Dev API
@@ -1241,8 +1220,7 @@ cronex                                  Ruby library that converts cron expressi
 cruise                                  A fast, OS-native file watcher for Ruby
                                         |__ https://github.com/marcoroth/cruise
 
-crypt19-rb                              Crypt is a pure-ruby implementation of a number of popular encryption
-                                        |   algorithms.
+crypt19-rb                              Crypt is a pure-ruby implementation of a number of popular encryption algorithms.
                                         |__ https://github.com/coffeejunk/crypt19
 
 crystalruby                             Embed Crystal code directly in Ruby.
@@ -1254,25 +1232,22 @@ css-zero                                An opinionated CSS starter kit for your 
 css_parser                              Ruby CSS parser.
                                         |__ https://github.com/premailer/css_parser
 
-cssbundling-rails                       Bundle and process CSS with Tailwind, Bootstrap, PostCSS, Sass in Rails via
-                                        |   Node.js.
+cssbundling-rails                       Bundle and process CSS with Tailwind, Bootstrap, PostCSS, Sass in Rails via Node.js.
                                         |__ https://github.com/rails/cssbundling-rails
 
 csv                                     CSV Reading and Writing
                                         |__ https://github.com/ruby/csv
 
-csvjson                                 csvjson - read tabular data in the CSV <3 JSON format, that is,
-                                        |   comma-separated values CSV (line-by-line) records with javascript object
-                                        |   notation (JSON) encoding rules
+csvjson                                 csvjson - read tabular data in the CSV <3 JSON format, that is, comma-separated values
+                                        |   CSV (line-by-line) records with javascript object notation (JSON) encoding rules
                                         |__ https://github.com/csvreader/csvjson
 
-csvreader                               csvreader - read tabular data in the comma-separated values (csv) format the
-                                        |   right way (uses best practices out-of-the-box with zero-configuration)
+csvreader                               csvreader - read tabular data in the comma-separated values (csv) format the right way
+                                        |   (uses best practices out-of-the-box with zero-configuration)
                                         |__ https://github.com/csvreader/csvreader
 
-csvyaml                                 csvyaml - read tabular data in the CSV <3 YAML format, that is,
-                                        |   comma-separated values CSV (line-by-line) records with yaml ain't markup
-                                        |   language (YAML) encoding rules
+csvyaml                                 csvyaml - read tabular data in the CSV <3 YAML format, that is, comma-separated values
+                                        |   CSV (line-by-line) records with yaml ain't markup language (YAML) encoding rules
                                         |__ https://github.com/csvreader/csvyaml
 
 cucumber                                cucumber-12.0.1
@@ -1305,10 +1280,10 @@ cucumber-tag-expressions                cucumber-tag-expressions-11.2.0
 cuprite                                 Headless Chrome driver for Capybara
                                         |__ https://github.com/rubycdp/cuprite
 
-curses                                  A Ruby binding for curses, ncurses, and PDCurses. curses is an extension
-                                        |   library for text UI applications. Formerly part of the Ruby standard library,
-                                        |   [curses was removed and placed in this gem][1] with the release of Ruby 2.1.0.
-                                        |   (see [ruby/ruby@9c5b2fd][2])
+curses                                  A Ruby binding for curses, ncurses, and PDCurses. curses is an extension library for
+                                        |   text UI applications. Formerly part of the Ruby standard library, [curses was removed
+                                        |   and placed in this gem][1] with the release of Ruby 2.1.0. (see
+                                        |   [ruby/ruby@9c5b2fd][2])
                                         |__ https://github.com/ruby/curses
 
 cztop                                   CZMQ FFI binding to bring ZMQ sockets to Ruby
@@ -1338,27 +1313,25 @@ data_migrate                            Rake tasks to migrate data alongside sch
 data_uri                                A URI class for parsing data URIs as per RFC2397
                                         |__ http://github.com/dball/data_uri
 
-database_cleaner                        Strategies for cleaning databases. Can be used to ensure a clean slate for
-                                        |   testing.
+database_cleaner                        Strategies for cleaning databases. Can be used to ensure a clean slate for testing.
                                         |__ https://github.com/DatabaseCleaner/database_cleaner
 
-database_cleaner-active_record          Strategies for cleaning databases using ActiveRecord. Can be used to ensure a
-                                        |   clean state for testing.
+database_cleaner-active_record          Strategies for cleaning databases using ActiveRecord. Can be used to ensure a clean
+                                        |   state for testing.
                                         |__ https://github.com/DatabaseCleaner/database_cleaner-active_record
 
-database_cleaner-core                   Strategies for cleaning databases. Can be used to ensure a clean slate for
-                                        |   testing.
+database_cleaner-core                   Strategies for cleaning databases. Can be used to ensure a clean slate for testing.
                                         |__ https://github.com/DatabaseCleaner/database_cleaner
 
-database_consistency                    Provide an easy way to check the consistency of the database constraints with
-                                        |   the application validations.
+database_consistency                    Provide an easy way to check the consistency of the database constraints with the
+                                        |   application validations.
                                         |__ https://github.com/djezzzl/database_consistency
 
 database_rewinder                       A minimalist's tiny and ultra-fast database cleaner
                                         |__ https://github.com/amatsuda/database_rewinder
 
-database_validations                    Provide compatibility between database constraints and ActiveRecord
-                                        |   validations with better performance and consistency.
+database_validations                    Provide compatibility between database constraints and ActiveRecord validations with
+                                        |   better performance and consistency.
                                         |__ https://github.com/toptal/database_validations
 
 datadog                                 Datadog tracing code for your Ruby applications
@@ -1403,8 +1376,8 @@ debugbar                                Powerful devtools for Ruby on Rails
 debugging                               Print debugging helpers
                                         |__ https://github.com/janlelis/debugging
 
-decant                                  A dependency-free frontmatter-aware framework-agnostic wrapper around a
-                                        |   directory of static content
+decant                                  A dependency-free frontmatter-aware framework-agnostic wrapper around a directory of
+                                        |   static content
                                         |__ https://github.com/benpickles/decant
 
 decide                                  Decision maker for Ruby: turn decision model answers into policy verdicts
@@ -1504,8 +1477,8 @@ discourse_math_bundle                   Bundle of MathJax and KaTeX libraries fo
 dispersion                              Syntac Highlighter for Ruby
                                         |__ https://github.com/joeldrapper/dispersion
 
-disposable                              Decorators on top of your ORM layer with change tracking, collection semantics
-                                        |   and nesting.
+disposable                              Decorators on top of your ORM layer with change tracking, collection semantics and
+                                        |   nesting.
                                         |__ https://github.com/apotonick/disposable
 
 dnsruby                                 Ruby DNS(SEC) implementation
@@ -1556,15 +1529,14 @@ drg_material_icons                      an asset gemification of the Google Mate
 dry-cli                                 Common framework to build command line interfaces with Ruby
                                         |__ https://dry-rb.org/gems/dry-cli
 
-dry-cli-autocomplete                    A missing auto-complete addition for dry-cli powered Ruby CLI tools for BASH &
-                                        |   ZSH
+dry-cli-autocomplete                    A missing auto-complete addition for dry-cli powered Ruby CLI tools for BASH & ZSH
                                         |__ https://github.com/kigster/dry-cli-autocomplete
 
 dry-cli-help                            Configurable, wrapped, colored help screens for dry-cli applications
                                         |__ https://github.com/kigster/dry-cli-help
 
-dry-cli-ui                              'Runtime terminal UI for dry-cli commands: spinners, progress, boxes, task
-                                        |   trees, tables, prompts'
+dry-cli-ui                              'Runtime terminal UI for dry-cli commands: spinners, progress, boxes, task trees,
+                                        |   tables, prompts'
                                         |__ https://github.com/kigster/dry-cli-ui
 
 dry-configurable                        A mixin to add configuration functionality to your classes
@@ -1609,8 +1581,8 @@ dry-schema                              Coercion and validation for data structu
 dry-struct                              Typed structs and value objects
                                         |__ https://dry-rb.org/gems/dry-struct
 
-dry-types                               Type system for Ruby supporting coercions, constraints and complex types like
-                                        |   structs, value objects, enums etc
+dry-types                               Type system for Ruby supporting coercions, constraints and complex types like structs,
+                                        |   value objects, enums etc
                                         |__ https://dry-rb.org/gems/dry-types
 
 dry-validation                          Validation library
@@ -1628,9 +1600,9 @@ ductwork                                A durable workflow orchestration framewo
 dumb_delegator                          Delegator class that delegates ALL the things
                                         |__ https://github.com/stevenharman/dumb_delegator
 
-dynamicschema                           DynamicSchema is a lightweight and simple yet powerful gem that enables
-                                        |   flexible semantic schema definitions for constructing and validating complex
-                                        |   configurations and other similar payloads.
+dynamicschema                           DynamicSchema is a lightweight and simple yet powerful gem that enables flexible
+                                        |   semantic schema definitions for constructing and validating complex configurations and
+                                        |   other similar payloads.
                                         |__ https://github.com/EndlessInternational/dynamic_schema
 
 e2mmap                                  Module for defining custom exceptions with specific messages.
@@ -1678,7 +1650,7 @@ encryptor                               A simple wrapper for the standard ruby O
 english                                 Require 'English.rb' to reference global variables with less cryptic names.
                                         |__ https://github.com/ruby/English
 
-engtagger                               A probability based, corpus-trained English POS tagger
+engtagger                               A corpus-trained English POS tagger in pure Ruby
                                         |__ https://github.com/yohasebe/engtagger
 
 enumerable-statistics                   Statistics features for Enumerable
@@ -1687,8 +1659,8 @@ enumerable-statistics                   Statistics features for Enumerable
 ephem                                   Compute astronomical ephemerides from NASA/JPL DE and IMCCE INPOP
                                         |__ https://github.com/rhannequin/ruby-ephem
 
-eps                                     Machine learning for Ruby. Supports regression (linear regression) and
-                                        |   classification (naive Bayes)
+eps                                     Machine learning for Ruby. Supports regression (linear regression) and classification
+                                        |   (naive Bayes)
                                         |__ https://github.com/ankane/eps
 
 equatable                               Provide equality comparison methods for objects based on their attributes.
@@ -1709,8 +1681,7 @@ erubi                                   Small ERB Implementation
 erubis                                  a fast and extensible eRuby implementation which supports multi-language
                                         |__ http://www.kuwata-lab.com/erubis/
 
-escrow_machines                         Bounded-counter escrow for Ruby: conserved rights, local spends, replay-safe
-                                        |   transfers
+escrow_machines                         Bounded-counter escrow for Ruby: conserved rights, local spends, replay-safe transfers
                                         |__ https://github.com/seuros/escrow_machines
 
 esquema                                 Generate json-schema from ActiveRecord models.
@@ -1768,8 +1739,8 @@ execjs                                  Run JavaScript code from Ruby
 exeggutor                               A Simple, Capable, and Unified Interface for Running Subprocesses in Ruby
                                         |__ https://github.com/michaeleisel/Exeggutor
 
-exhale                                  The contraction toolkit for Rails. Its first check, exhale dry, fails a PR
-                                        |   while the codebase holds duplication the Contract doesn't keep
+exhale                                  The contraction toolkit for Rails. Its first check, exhale dry, fails a PR while the
+                                        |   codebase holds duplication the Contract doesn't keep
                                         |__ https://github.com/tools4imps/exhale-ruby
 
 exifr                                   Read EXIF from JPEG and TIFF images
@@ -1790,27 +1761,25 @@ facets                                  The orginal well curated collection of e
 fact_db                                 Temporal fact tracking with entity resolution and audit trails
                                         |__ https://github.com/MadBomber/fact_db
 
-factbook                                factbook - umbrella - all together incl. factbook readers, writers 'n'
-                                        |   importers
+factbook                                factbook - umbrella - all together incl. factbook readers, writers 'n' importers
                                         |__ https://github.com/factbook/factbook
 
 factbook-codes                          factbook-codes - world factbook country codes (by region, by category, etc.)
                                         |__ https://github.com/factbook/factbook
 
-factbook-fields                         factbook-fields - world factbook country profile meta data - categories,
-                                        |   fields, subfields, and more
+factbook-fields                         factbook-fields - world factbook country profile meta data - categories, fields,
+                                        |   subfields, and more
                                         |__ https://github.com/factbook/factbook
 
-factbook-readers                        factbook-readers - turn thee world factbook country profile pages into open
-                                        |   structured data e.g JSON
+factbook-readers                        factbook-readers - turn thee world factbook country profile pages into open structured
+                                        |   data e.g JSON
                                         |__ https://github.com/factbook/factbook
 
 factory_bot                             factory_bot provides a framework and DSL for defining and using model instance
                                         |   factories.
                                         |__ https://github.com/thoughtbot/factory_bot
 
-factory_bot_rails                       factory_bot_rails provides integration between factory_bot and Rails 6.1 or
-                                        |   newer
+factory_bot_rails                       factory_bot_rails provides integration between factory_bot and Rails 6.1 or newer
                                         |__ https://github.com/thoughtbot/factory_bot_rails
 
 fair_machines                           Native per-tenant admission budgets and deficit fairness
@@ -1852,8 +1821,7 @@ faraday-em_synchrony                    Faraday adapter for EM::Synchrony
 faraday-excon                           Faraday adapter for Excon
                                         |__ https://github.com/lostisland/faraday-excon
 
-faraday-follow_redirects                Faraday 1.x and 2.x compatible extraction of
-                                        |   FaradayMiddleware::FollowRedirects
+faraday-follow_redirects                Faraday 1.x and 2.x compatible extraction of FaradayMiddleware::FollowRedirects
                                         |__ https://github.com/tisba/faraday-follow-redirects
 
 faraday-http-cache                      A Faraday middleware that stores and validates cache expiration.
@@ -1895,8 +1863,8 @@ farce                                   Fiber And Ractor Compatibility Enabler
 fast-mcp                                A Ruby implementation of the Model Context Protocol.
                                         |__ https://github.com/yjacquin/fast_mcp
 
-fast-mcp-annotations                    A Ruby implementation of the Model Context Protocol. Forked from
-                                        |   yjacquin/fast_mcp to add annotations.
+fast-mcp-annotations                    A Ruby implementation of the Model Context Protocol. Forked from yjacquin/fast_mcp to
+                                        |   add annotations.
                                         |__ https://github.com/parruda/fast-mcp
 
 fast-stemmer                            Fast Porter stemmer based on a C version of algorithm
@@ -1947,8 +1915,7 @@ feedbag                                 RSS/Atom feed auto-discovery tool
 feedjira                                A feed parsing library
                                         |__ https://github.com/feedjira/feedjira
 
-feelings                                'Probabilistic conditionals for Ruby: Feelings(message).like?("genuinely
-                                        |   urgent")'
+feelings                                'Probabilistic conditionals for Ruby: Feelings(message).like?("genuinely urgent")'
                                         |__ https://github.com/obie/feelings
 
 ferrum                                  Ruby headless Chrome driver
@@ -1969,12 +1936,11 @@ ffi                                     Ruby FFI
 ffi-compiler                            Ruby FFI Rakefile generator
                                         |__ https://github.com/ffi/ffi-compiler
 
-ffi-rzmq                                This gem wraps the ZeroMQ (0mq) networking library using Ruby FFI (foreign
-                                        |   function interface).
+ffi-rzmq                                This gem wraps the ZeroMQ (0mq) networking library using Ruby FFI (foreign function
+                                        |   interface).
                                         |__ http://github.com/chuckremes/ffi-rzmq
 
-ffi-rzmq-core                           This gem provides only the FFI wrapper for the ZeroMQ (0mq) networking
-                                        |   library.
+ffi-rzmq-core                           This gem provides only the FFI wrapper for the ZeroMQ (0mq) networking library.
                                         |__ http://github.com/chuckremes/ffi-rzmq-core
 
 ffmpeg_core                             Modern Ruby wrapper for FFmpeg
@@ -2094,9 +2060,8 @@ freyia                                  Define and execute automated tasks like 
 friendly_id                             A comprehensive slugging and pretty-URL plugin.
                                         |__ https://github.com/norman/friendly_id
 
-front_matter_parser                     Library to parse a front matter from strings or files. It allows writing
-                                        |   syntactically correct source files, marking front matters as comments in the
-                                        |   source file language.
+front_matter_parser                     Library to parse a front matter from strings or files. It allows writing syntactically
+                                        |   correct source files, marking front matters as comments in the source file language.
                                         |__ https://github.com/waiting-for-dev/front_matter_parser
 
 fspath                                  Better than Pathname
@@ -2275,8 +2240,8 @@ google_calendar_mcp                     A Model Context Protocol (MCP) server fo
 google_currency                         Access the Google Currency exchange rate data.
                                         |__ http://rubymoney.github.com/google_currency
 
-google_search_results                   Get Google, Bing, Baidu, Ebay, Yahoo, Yandex, Home depot, Naver, Apple,
-                                        |   Duckduckgo, Youtube search results via SerpApi.com
+google_search_results                   Get Google, Bing, Baidu, Ebay, Yahoo, Yandex, Home depot, Naver, Apple, Duckduckgo,
+                                        |   Youtube search results via SerpApi.com
                                         |__ https://github.com/serpapi/google-search-results-ruby
 
 googleapis-common-protos-types          Common protocol buffer types used in Google APIs
@@ -2315,8 +2280,8 @@ graphql-client                          GraphQL Client
 graphql_rails                           Rails style structure for GraphQL API.
                                         |__ https://github.com/samesystem/graphql_rails
 
-graphwerk                               Visualise dependencies between your application and it's Packwerk packages
-                                        |   using Graphviz.
+graphwerk                               Visualise dependencies between your application and it's Packwerk packages using
+                                        |   Graphviz.
                                         |__ https://github.com/tricycle/graphwerk
 
 groq                                    Client library for Groq API for fast LLM inference.
@@ -2340,8 +2305,8 @@ guard                                   Guard keeps an eye on your file modifica
 guardrails-ruby                         Input/output validation and safety framework for LLM applications in Ruby
                                         |__ https://github.com/johannesdwicahyo/guardrails-ruby
 
-guess_html_encoding                     A small gem that attempts to guess and then force encoding of HTML documents
-                                        |   for Ruby 1.9
+guess_html_encoding                     A small gem that attempts to guess and then force encoding of HTML documents for Ruby
+                                        |   1.9
                                         |__ http://github.com/cantino/guess_html_encoding
 
 gum                                     Ruby wrapper for Charm's gum CLI tool.
@@ -2371,8 +2336,8 @@ hamster                                 Efficient, immutable, thread-safe collec
 hana                                    Implementation of [JSON Patch][1] and [JSON Pointer][2] RFC.
                                         |__ http://github.com/tenderlove/hana
 
-hanami-view                             A complete, standalone view rendering system that gives you everything you
-                                        |   need to write well-factored view code
+hanami-view                             A complete, standalone view rendering system that gives you everything you need to
+                                        |   write well-factored view code
                                         |__ https://hanamirb.org
 
 handlebars_assets                       Compile Handlebars templates in the Rails asset pipeline.
@@ -2387,15 +2352,14 @@ harel_machines                          Statechart hierarchy for Ruby: which sta
 harmonica                               A simple, physics-based animation library for Ruby.
                                         |__ https://github.com/marcoroth/harmonica-ruby
 
-hash_with_dot_access                    Subclass of HashWithIndifferentAccess which provides dot access via
-                                        |   method_missing
+hash_with_dot_access                    Subclass of HashWithIndifferentAccess which provides dot access via method_missing
                                         |__ https://github.com/bridgetownrb/hash_with_dot_access
 
 hashdiff                                Hashdiff is a diff lib to compute the smallest difference between two hashes.
                                         |__ https://github.com/liufengyun/hashdiff
 
 hashery                                 Facets-bread collection of Hash-like classes.
-                                        |__ http://rubyworks.github.com/hashery
+                                        |__ https://rubyworks.github.io/hashery
 
 hashie                                  Your friendly neighborhood hash library.
                                         |__ https://github.com/hashie/hashie
@@ -2458,8 +2422,8 @@ hotwire-livereload                      Automatically reload Hotwire Turbo when 
 hotwire-spark                           Smooth live reloading for your Rails apps
                                         |__ https://github.com/hotwired/spark
 
-hotwire_club-mcp                        MCP server for Hotwire Club knowledge base - provides tools for searching,
-                                        |   browsing, and discovering documentation
+hotwire_club-mcp                        MCP server for Hotwire Club knowledge base - provides tools for searching, browsing,
+                                        |   and discovering documentation
                                         |__ https://github.com/julianrubisch/hotwire_club-mcp
 
 htm                                     Hierarchical Temporal Memory for LLM robots
@@ -2495,8 +2459,8 @@ http-cookie                             A Ruby library to handle HTTP Cookies ba
 http-form_data                          http-form_data-2.3.0
                                         |__ https://github.com/httprb/form_data.rb
 
-http_accept_language                    Find out which locale the user preferes by reading the languages they
-                                        |   specified in their browser
+http_accept_language                    Find out which locale the user preferes by reading the languages they specified in
+                                        |   their browser
                                         |__ https://github.com/iain/http_accept_language
 
 http_parser.rb                          Simple callback-based HTTP request/response parser
@@ -2526,8 +2490,8 @@ hunch                                   Probabilistic control flow for Ruby
 hutch                                   Opinionated asynchronous inter-service communication using RabbitMQ
                                         |__ https://github.com/ruby-amqp/hutch
 
-hyll                                    A fast, memory-efficient Ruby implementation of HyperLogLog for counting
-                                        |   unique elements in large datasets
+hyll                                    A fast, memory-efficient Ruby implementation of HyperLogLog for counting unique
+                                        |   elements in large datasets
                                         |__ https://github.com/davidesantangelo/hyll
 
 hyperclient                             
@@ -2551,21 +2515,20 @@ ice_nine                                Deep Freeze Ruby Objects
 idn-ruby                                LibIDN Ruby Bindings.
                                         |__ http://github.com/deepfryed/idn-ruby
 
-iers                                    Earth orientation parameters and time scale values from the International
-                                        |   Earth Rotation and Reference Systems Service (IERS).
+iers                                    Earth orientation parameters and time scale values from the International Earth
+                                        |   Rotation and Reference Systems Service (IERS).
                                         |__ https://github.com/rhannequin/iers
 
 ima                                     ima is the ai agenic framework for super monkeys
                                         |__ https://github.com/ahoward/ima
 
-image_optim                             Command line tool and ruby interface to optimize (lossless compress,
-                                        |   optionally lossy) jpeg, png, gif and svg images using external utilities
-                                        |   (advpng, gifsicle, jhead, jpeg-recompress, jpegoptim, jpegrescan, jpegtran,
-                                        |   optipng, oxipng, pngcrush, pngout, pngquant, svgo)
+image_optim                             Command line tool and ruby interface to optimize (lossless compress, optionally lossy)
+                                        |   jpeg, png, gif and svg images using external utilities (advpng, gifsicle, jhead,
+                                        |   jpeg-recompress, jpegoptim, jpegrescan, jpegtran, optipng, oxipng, pngcrush, pngout,
+                                        |   pngquant, svgo)
                                         |__ https://github.com/toy/image_optim
 
-image_processing                        High-level wrapper for processing images for the web with ImageMagick or
-                                        |   libvips.
+image_processing                        High-level wrapper for processing images for the web with ImageMagick or libvips.
                                         |__ https://github.com/janko/image_processing
 
 image_size                              Measure image size/dimensions using pure Ruby
@@ -2583,12 +2546,11 @@ imgproxy-rails                          integration of imgproxy.rb with ActiveSt
 immutable-ruby                          Efficient, immutable, thread-safe collection classes for Ruby
                                         |__ https://github.com/immutable-ruby/immutable-ruby
 
-importmap-rails                         Use ESM with importmap to manage modern JavaScript in Rails without
-                                        |   transpiling or bundling.
+importmap-rails                         Use ESM with importmap to manage modern JavaScript in Rails without transpiling or
+                                        |   bundling.
                                         |__ https://github.com/rails/importmap-rails
 
-imprint                                 A gem to help improve logging. Focused on request tracing and cross app
-                                        |   tracing.
+imprint                                 A gem to help improve logging. Focused on request tracing and cross app tracing.
                                         |__ https://rubygems.org/gems/imprint
 
 in_threads                              Run all possible enumerable methods in concurrent/parallel threads
@@ -2612,8 +2574,8 @@ inifile                                 INI file reader and writer
 iniparse                                A pure Ruby library for parsing INI documents.
                                         |__ http://github.com/antw/iniparse
 
-iniparser                               iniparser - read / parse INI configuration, settings and data files into a
-                                        |   hash (incl. named subsections)
+iniparser                               iniparser - read / parse INI configuration, settings and data files into a hash (incl.
+                                        |   named subsections)
                                         |__ https://github.com/datatxt/iniparser
 
 initable                                An automatic object initializer.
@@ -2628,9 +2590,9 @@ inline                                  A library for definign custom key bindin
 inline_svg                              Embeds an SVG document, inline.
                                         |__ https://github.com/jamesmartin/inline_svg
 
-inquirex                                A declarative, rules-driven questionnaire engine for building
-                                        |   conditionally-branching intake forms, qualification wizards, and surveys in
-                                        |   pure Ruby, with additional plugins providing LLM/AI support. See inquirex-llm.
+inquirex                                A declarative, rules-driven questionnaire engine for building conditionally-branching
+                                        |   intake forms, qualification wizards, and surveys in pure Ruby, with additional plugins
+                                        |   providing LLM/AI support. See inquirex-llm.
                                         |__ https://github.com/inquirex/inquirex
 
 inquirex-llm                            LLM integration verbs for the Inquirex questionnaire engine
@@ -2642,9 +2604,9 @@ inspectable                             A customizable object inspector.
 instructor-rb                           Structured extraction in Ruby, powered by llms.
                                         |__ https://github.com/instructor-ai/instructor-rb
 
-intelligence                            A Ruby gem for seamlessly and uniformly interacting with large languge and
-                                        |   vision model (LLM) API's served by numerous services, including those of
-                                        |   OpenAI, Anthropic, Google and others.
+intelligence                            A Ruby gem for seamlessly and uniformly interacting with large languge and vision
+                                        |   model (LLM) API's served by numerous services, including those of OpenAI, Anthropic,
+                                        |   Google and others.
                                         |__ https://github.com/EndlessInternational/intelligence
 
 interactive_editor                      Interactive editing in irb.
@@ -2674,8 +2636,8 @@ io-stream                               Provides a generic stream wrapper for IO
 io-wait                                 Deprecated: All functionality ships with Ruby 3.2 and higher.
                                         |__ https://github.com/ruby/io-wait
 
-iodine                                  iodine - a fast HTTP / Websocket Server with Pub/Sub support, optimized for
-                                        |   Ruby MRI on Linux / BSD / Windows
+iodine                                  iodine - a fast HTTP / Websocket Server with Pub/Sub support, optimized for Ruby MRI
+                                        |   on Linux / BSD / Windows
                                         |__ https://github.com/boazsegev/iodine
 
 ipaddr                                  A class to manipulate an IP address in ruby
@@ -2708,8 +2670,8 @@ isolator                                Detect non-atomic interactions within DB
 ivar                                    A Ruby gem that automatically checks for typos in instance variables.
                                         |__ https://github.com/avdi/ivar
 
-jaro_winkler                            An implementation of Jaro-Winkler distance algorithm written \ in C extension
-                                        |   which supports any kind of string encoding.
+jaro_winkler                            An implementation of Jaro-Winkler distance algorithm written \ in C extension which
+                                        |   supports any kind of string encoding.
                                         |__ https://github.com/tonytonyjan/jaro_winkler
 
 jbuilder                                Create JSON structures via a Builder-style DSL
@@ -2736,8 +2698,8 @@ job-iteration                           Makes your background jobs interruptible
 join_machines                           Bounded two-input interval-join bookkeeping for Ruby
                                         |__ https://github.com/seuros/join_machines
 
-journal_machines                        Log segment metadata for Ruby: roll decisions, compaction candidates,
-                                        |   pin-gated reclaim
+journal_machines                        Log segment metadata for Ruby: roll decisions, compaction candidates, pin-gated
+                                        |   reclaim
                                         |__ https://github.com/seuros/journal_machines
 
 jquery-rails                            Use jQuery with Rails 4+
@@ -2749,8 +2711,7 @@ jquery-ui-rails                         jQuery UI packaged for the Rails asset p
 js_regex                                Converts Ruby regexes to JavaScript regexes.
                                         |__ https://github.com/jaynetics/js_regex
 
-jsbundling-rails                        Bundle and transpile JavaScript in Rails with bun, esbuild, rollup.js, or
-                                        |   Webpack.
+jsbundling-rails                        Bundle and transpile JavaScript in Rails with bun, esbuild, rollup.js, or Webpack.
                                         |__ https://github.com/rails/jsbundling-rails
 
 json                                    JSON Implementation for Ruby
@@ -2759,8 +2720,11 @@ json                                    JSON Implementation for Ruby
 json-canonicalization                   JSON Canonicalization for Ruby.
                                         |__ http://github.com/dryruby/json-canonicalization
 
-json-jwt                                JSON Web Token and its family (JSON Web Signature, JSON Web Encryption and
-                                        |   JSON Web Key) in Ruby
+json-generic_object                     JSON::GenericObject extracted from the json gem.
+                                        |__ https://github.com/flori/json-generic_object
+
+json-jwt                                JSON Web Token and its family (JSON Web Signature, JSON Web Encryption and JSON Web
+                                        |   Key) in Ruby
                                         |__ https://github.com/nov/json-jwt
 
 json-repair                             Repair invalid or malformed JSON documents, including LLM output.
@@ -2781,8 +2745,8 @@ json_rpc_handler                        A spec-compliant JSON-RPC 2.0 handler
 json_schema                             A JSON Schema V4 and Hyperschema V4 parser and validator.
                                         |__ https://github.com/brandur/json_schema
 
-json_schemer                            JSON Schema validator. Supports drafts 4, 6, 7, 2019-09, 2020-12, OpenAPI 3.0,
-                                        |   and OpenAPI 3.1.
+json_schemer                            JSON Schema validator. Supports drafts 4, 6, 7, 2019-09, 2020-12, OpenAPI 3.0, and
+                                        |   OpenAPI 3.1.
                                         |__ https://github.com/davishmcclurg/json_schemer
 
 json_skooma                             I bring some sugar for your JSONs.
@@ -2797,8 +2761,7 @@ jsonapi-serializable                    Conveniently serialize JSON API resource
 jsonrpc-middleware                      Rack middleware implementing the JSON-RPC 2.0 protocol.
                                         |__ https://github.com/wilsonsilva/jsonrpc-middleware
 
-jsonrpc-rails                           A Railtie-based gem that brings JSON-RPC 2.0 support to your Rails
-                                        |   application.
+jsonrpc-rails                           A Railtie-based gem that brings JSON-RPC 2.0 support to your Rails application.
                                         |__ https://github.com/seuros/jsonrpc-rails
 
 jumon                                   The Prompt testing library for LLM that allows comparing patterns of prompts.
@@ -2831,17 +2794,16 @@ kaminari-core                           Kaminari's core pagination library
 karafka-core                            Karafka ecosystem core modules
                                         |__ https://karafka.io
 
-karafka-rdkafka                         The rdkafka gem is a modern Kafka client library for Ruby based on librdkafka.
-                                        |   It wraps the production-ready C client using the ffi gem and targets Kafka
-                                        |   1.0+ and Ruby 3.3+.
+karafka-rdkafka                         The rdkafka gem is a modern Kafka client library for Ruby based on librdkafka. It
+                                        |   wraps the production-ready C client using the ffi gem and targets Kafka 1.0+ and Ruby
+                                        |   3.3+.
                                         |__ https://rubygems.org/gems/karafka-rdkafka
 
 kbs                                     Knowledge-Based System with RETE inference, Blackboard architecture, and AI
                                         |   integration
                                         |__ https://github.com/madbomber/kbs
 
-kernai                                  A minimal, extensible AI agent kernel based on a universal structured block
-                                        |   protocol
+kernai                                  A minimal, extensible AI agent kernel based on a universal structured block protocol
                                         |__ https://github.com/Eth3rnit3/kernai
 
 keynote                                 Flexible presenters for Rails
@@ -2874,8 +2836,8 @@ kramdown-parser-gfm                     kramdown-parser-gfm provides a kramdown 
 kredis                                  Higher-level data structures built on Redis.
                                         |__ https://github.com/rails/kredis
 
-kreuzberg                               Document intelligence library — extract text from PDFs, Office docs, images,
-                                        |   and 75+ formats
+kreuzberg                               Document intelligence library — extract text from PDFs, Office docs, images, and 75+
+                                        |   formats
                                         |__ https://github.com/kreuzberg-dev/kreuzberg-lts
 
 kwalify                                 a parser, schema validator, and data-binding tool for YAML and JSON.
@@ -2905,8 +2867,8 @@ language_server-protocol                A Language Server Protocol SDK
 lapsoss                                 Modern error reporting with pluggable adapters for Rails applications
                                         |__ https://github.com/seuros/lapsoss
 
-launchy                                 Launchy is helper class for launching cross-platform applications in a fire
-                                        |   and forget manner.
+launchy                                 Launchy is helper class for launching cross-platform applications in a fire and forget
+                                        |   manner.
                                         |__ https://github.com/copiousfreetime/launchy
 
 ld-eventsource                          LaunchDarkly SSE client
@@ -2918,8 +2880,8 @@ leann                                   Lightweight vector search and RAG for Ru
 lease_machines                          Native lease lifecycle and fencing decisions for Ruby
                                         |__ https://github.com/seuros/lease_machines
 
-lefthook                                A single dependency-free binary to manage all your git hooks that works with
-                                        |   any language in any environment, and in all common team workflows.
+lefthook                                A single dependency-free binary to manage all your git hooks that works with any
+                                        |   language in any environment, and in all common team workflows.
                                         |__ https://github.com/evilmartians/lefthook
 
 legate                                  Legate — AI Agent Framework for Ruby
@@ -2928,12 +2890,11 @@ legate                                  Legate — AI Agent Framework for Ruby
 legion-apollo                           Apollo client library for the LegionIO framework
                                         |__ https://github.com/LegionIO/legion-apollo
 
-legion-cache                            Wraps both the redis and dalli gems to make a consistent interface for
-                                        |   accessing cached objects
+legion-cache                            Wraps both the redis and dalli gems to make a consistent interface for accessing
+                                        |   cached objects
                                         |__ https://github.com/LegionIO/legion-cache
 
-legion-crypt                            Handles requests for encrypt, decrypting, connecting to Vault, among other
-                                        |   things
+legion-crypt                            Handles requests for encrypt, decrypting, connecting to Vault, among other things
                                         |__ https://github.com/LegionIO/legion-crypt
 
 legion-data                             Manages the connects to the backend database
@@ -2942,12 +2903,11 @@ legion-data                             Manages the connects to the backend data
 legion-gaia                             Cognitive coordination layer for the LegionIO framework
                                         |__ https://github.com/LegionIO/legion-gaia
 
-legion-json                             Wraps multi_json, json_pure and others to allow for interchanging json gems
-                                        |   without deploying all new extensions
+legion-json                             Wraps multi_json, json_pure and others to allow for interchanging json gems without
+                                        |   deploying all new extensions
                                         |__ https://github.com/LegionIO/legion-json
 
-legion-llm                              'LLM gateway: tiered routing, mid-stream failover, and context curation in one
-                                        |   proxy'
+legion-llm                              LLM gateway: tiered routing, mid-stream failover, and context curation in one proxy
                                         |__ https://github.com/LegionIO/legion-llm
 
 legion-logging                          The logging class that the LegionIO framework uses
@@ -2965,8 +2925,8 @@ legion-transport                        Manages the connection to the transport 
 legion-tty                              Interactive terminal UI for the LegionIO framework
                                         |__ https://github.com/LegionIO/legion-tty
 
-legionio                                'Modular Ruby framework: distributed async job engine with optional LLM
-                                        |   gateway, MCP server, and RBAC'
+legionio                                'Modular Ruby framework: distributed async job engine with optional LLM gateway, MCP
+                                        |   server, and RBAC'
                                         |__ https://github.com/LegionIO/LegionIO
 
 leptris                                 Nokogiri-compatible Ruby binding for libleptris (XML 1.0, XPath 1.0, SAX)
@@ -3129,8 +3089,8 @@ liter_llm                               Universal LLM API client with Rust-power
 literal                                 Enums, properties, generics, structured objects and runtime type checking.
                                         |__ https://literal.fun
 
-literate_randomizer                     A random sentence and paragraph generator gem. Using Markov chains, this
-                                        |   generates near-english prose.
+literate_randomizer                     A random sentence and paragraph generator gem. Using Markov chains, this generates
+                                        |   near-english prose.
                                         |__ https://github.com/Imikimi-LLC/literate_randomizer
 
 little-plugger                          LittlePlugger is a module that provides Gem based plugin management.
@@ -3148,8 +3108,8 @@ llhttp                                  Ruby bindings for llhttp.
 llhttp-ffi                              Ruby FFI bindings for llhttp.
                                         |__ https://github.com/bryanp/llhttp/
 
-llm-docs-builder                        Build and optimize documentation for LLMs - generate llms.txt, transform
-                                        |   markdown, and more
+llm-docs-builder                        Build and optimize documentation for LLMs - generate llms.txt, transform markdown, and
+                                        |   more
                                         |__ https://github.com/mensfeld/llm-docs-builder
 
 llm-shell                               The llm.rb console in a single RubyGem
@@ -3158,8 +3118,7 @@ llm-shell                               The llm.rb console in a single RubyGem
 llm.rb                                  Ruby's most capable AI runtime
                                         |__ https://github.com/llmrb/llm.rb
 
-llm_classifier                          LLM-powered classification for Ruby with pluggable adapters and Rails
-                                        |   integration
+llm_classifier                          LLM-powered classification for Ruby with pluggable adapters and Rails integration
                                         |__ https://github.com/AxiumFoundry/llm_classifier
 
 llm_orchestrator                        A lightweight ruby framework for orchestrating operations via LLM APIs
@@ -3172,12 +3131,10 @@ llm_rescuer                             Fix the billion-dollar mistake by spendi
 llmemory                                Persistent memory system for LLM agents
                                         |__ https://github.com/entaina/llmemory
 
-locale                                  Ruby-Locale is the pure ruby library which provides basic APIs for
-                                        |   localization.
+locale                                  Ruby-Locale is the pure ruby library which provides basic APIs for localization.
                                         |__ https://github.com/ruby-gettext/locale
 
-localhost                               Manage a local certificate authority for self-signed localhost development
-                                        |   servers.
+localhost                               Manage a local certificate authority for self-signed localhost development servers.
                                         |__ https://github.com/socketry/localhost
 
 lockf.rb                                Ruby bindings for lockf(3)
@@ -3189,8 +3146,7 @@ lockfile                                lockfile
 lode                                    A monadic store of marshaled objects.
                                         |__ https://alchemists.io/projects/lode
 
-log_analyzer                            log_analyzer gem is created to get statistics about your views rendering
-                                        |   performance.
+log_analyzer                            log_analyzer gem is created to get statistics about your views rendering performance.
                                         |__ https://github.com/igorkasyanchuk
 
 loggability                             A composable logging system built on the standard Logger library.
@@ -3211,8 +3167,8 @@ logster                                 UI for viewing logs in Rack
 logutils                                Another Logger
                                         |__ https://github.com/rubylibs/logutils
 
-loofah                                  Loofah is a general library for manipulating and transforming HTML/XML
-                                        |   documents and fragments, built on top of Nokogiri.
+loofah                                  Loofah is a general library for manipulating and transforming HTML/XML documents and
+                                        |   fragments, built on top of Nokogiri.
                                         |__ https://github.com/flavorjones/loofah
 
 lookbook                                Lookbook is a UI development environment for Ruby on Rails applications
@@ -3236,12 +3192,12 @@ lru_redux                               An efficient implementation of an lru ca
 lucide-rails                            Ruby on Rails views helper method for rendering Lucide icons.
                                         |__ https://github.com/heyvito/lucide-rails
 
-lumberjack                              A simple, powerful, and fast logging utility with excellent structured logging
-                                        |   support that can be a drop in replacement for the standard library Logger.
+lumberjack                              A simple, powerful, and fast logging utility with excellent structured logging support
+                                        |   that can be a drop in replacement for the standard library Logger.
                                         |__ https://github.com/bdurand/lumberjack
 
-lumberjack_json_device                  A logging device for the lumberjack gem that writes log entries as JSON
-                                        |   documents for use with structured logging.
+lumberjack_json_device                  A logging device for the lumberjack gem that writes log entries as JSON documents for
+                                        |   use with structured logging.
                                         |__ https://github.com/bdurand/lumberjack_json_device
 
 lumberjack_rails                        Support for using the lumberjack logging library in Rails applications.
@@ -3305,8 +3261,7 @@ maxminddb                               MaxMind DB binary file reader.
 mcp                                     The official Ruby SDK for Model Context Protocol servers and clients
                                         |__ https://github.com/modelcontextprotocol/ruby-sdk
 
-mcp-rb                                  A lightweight Ruby framework for implementing MCP (Model Context Protocol)
-                                        |   servers
+mcp-rb                                  A lightweight Ruby framework for implementing MCP (Model Context Protocol) servers
                                         |__ https://github.com/funwarioisii/mcp-rb
 
 mdl                                     Markdown lint tool
@@ -3348,14 +3303,14 @@ merge_machines                          Conflict-free replicated data types for 
 merkle_machines                         Bounded digest-tree comparison for Ruby
                                         |__ https://github.com/seuros/merkle_machines
 
-mermaid                                 Generate Diagrams and Flowcharts with Mermaid
+mermaid                                 Mermaid text for the diagrams of the diagram gem
                                         |__ https://github.com/seuros/mermaid-ruby
 
 message_bus                             
                                         |__ https://github.com/discourse/message_bus
 
-messageformat-wrapper                   A wrapper around the @messageformat/core npm package to compile MessageFormat
-                                        |   messages in Ruby
+messageformat-wrapper                   A wrapper around the @messageformat/core npm package to compile MessageFormat messages
+                                        |   in Ruby
                                         |__ https://github.com/discourse/messageformat
 
 meta-tags                               Collection of metadata helpers for Ruby on Rails.
@@ -3382,17 +3337,17 @@ middleman-core                          Hand-crafted frontend development
 milestoner                              A command line interface for automated Git repository milestones.
                                         |__ https://alchemists.io/projects/milestoner
 
-mime-types                              The mime-types library provides a library and registry for information about
-                                        |   MIME content type definitions
+mime-types                              The mime-types library provides a library and registry for information about MIME
+                                        |   content type definitions
                                         |__ https://github.com/mime-types/ruby-mime-types/
 
-mime-types-data                         mime-types-data provides a registry for information about MIME media type
+mime-types-data                         `mime-types-data` provides a registry for information about MIME media type
                                         |   definitions
                                         |__ https://github.com/mime-types/mime-types-data/
 
-minds_sdk                               Minds Ruby SDK provides an interface to interact with the Minds AI system API.
-                                        |   It allows you to create and manage "minds" (artificial intelligences), create
-                                        |   chat completions, and manage data sources.
+minds_sdk                               Minds Ruby SDK provides an interface to interact with the Minds AI system API. It
+                                        |   allows you to create and manage "minds" (artificial intelligences), create chat
+                                        |   completions, and manage data sources.
                                         |__ https://github.com/tungnt1203/minds_ruby_sdk
 
 mini_embed                              Fast GGUF embedding extraction
@@ -3434,19 +3389,18 @@ minifts                                 A tiny, dependency-free in-memory full-t
 minio_runner                            Manages local minio binary installs
                                         |__ https://rubygemspec.org/gems/minio_runner
 
-minitar                                 The minitar library is a pure-Ruby library that provides the ability to deal
-                                        |   with POSIX tar(1) archive files
+minitar                                 The minitar library is a pure-Ruby library that provides the ability to deal with
+                                        |   POSIX tar(1) archive files
                                         |__ https://github.com/halostatue/minitar/
 
-minitest                                minitest provides a complete suite of testing facilities supporting TDD, BDD,
-                                        |   mocking, and benchmarking
+minitest                                minitest provides a complete suite of testing facilities supporting TDD, BDD, mocking,
+                                        |   and benchmarking
                                         |__ https://minite.st/
 
 minitest-difftastic                     Minitest Plugin to use difftastic for failed assertions
                                         |__ https://github.com/marcoroth/minitest-difftastic
 
-minitest-mock                           minitest/mock, by Steven Baker, is a beautifully tiny mock (and stub) object
-                                        |   framework
+minitest-mock                           minitest/mock, by Steven Baker, is a beautifully tiny mock (and stub) object framework
                                         |__ https://minite.st/
 
 minitest-ok                             'ok {1+1} == 2' instead of 'assert_equal 2, 1+1'
@@ -3497,8 +3451,7 @@ mixlib-cli                              A simple mixin for CLI interfaces, inclu
 mixlib-config                           A class based configuration library
                                         |__ https://github.com/chef/mixlib-config
 
-mixlib-install                          A library for interacting with Chef Software Inc's software distribution
-                                        |   systems.
+mixlib-install                          A library for interacting with Chef Software Inc's software distribution systems.
                                         |__ https://github.com/chef/mixlib-install
 
 mixlib-log                              A gem that provides a simple mixin for log functionality
@@ -3507,8 +3460,8 @@ mixlib-log                              A gem that provides a simple mixin for l
 mixlib-shellout                         Run external commands on Unix or Windows
                                         |__ https://github.com/chef/mixlib-shellout
 
-mixlib-versioning                       General purpose Ruby library that allows you to parse, compare and manipulate
-                                        |   version strings in multiple formats.
+mixlib-versioning                       General purpose Ruby library that allows you to parse, compare and manipulate version
+                                        |   strings in multiple formats.
                                         |__ https://github.com/chef/mixlib-versioning
 
 mize                                    Library that provides memoization for methods and functions
@@ -3583,8 +3536,8 @@ moxml                                   Unified XML manipulation library
 msgpack                                 MessagePack, a binary-based efficient data interchange format.
                                         |__ https://msgpack.org/
 
-mudis                                   A fast in-memory, thread-safe and high performance Ruby LRU cache with
-                                        |   compression and auto-expiry.
+mudis                                   A fast in-memory, thread-safe and high performance Ruby LRU cache with compression and
+                                        |   auto-expiry.
                                         |__ https://github.com/kiebor81/mudis
 
 multi_json                              A common interface to multiple JSON libraries.
@@ -3627,9 +3580,9 @@ n1_loader                               Loader to solve N+1 issue for good.
 n_plus_one_control                      RSpec and Minitest matchers to prevent N+1 queries problem
                                         |__ https://github.com/palkan/n_plus_one_control
 
-nano-bots                               'Ruby Implementation of Nano Bots: small, AI-powered bots for OpenAI ChatGPT,
-                                        |   Ollama, Mistral AI, Anthropic Claude, Cohere Command, Maritaca AI MariTalk,
-                                        |   and Google Gemini.'
+nano-bots                               'Ruby Implementation of Nano Bots: small, AI-powered bots for OpenAI ChatGPT, Ollama,
+                                        |   Mistral AI, Anthropic Claude, Cohere Command, Maritaca AI MariTalk, and Google
+                                        |   Gemini.'
                                         |__ https://github.com/icebaker/ruby-nano-bots
 
 nanoc                                   A static-site generator with a focus on flexibility.
@@ -3665,10 +3618,9 @@ naturally                               Sorts numbers according to the way peopl
 naught                                  Naught is a toolkit for building Null Objects
                                         |__ https://github.com/avdi/naught
 
-ncursesw                                'This wrapper provides access to the functions, macros, global variables and
-                                        |   constants of the ncurses library. These are mapped to a Ruby Module named
-                                        |   "Ncurses": Functions and external variables are implemented as singleton
-                                        |   functions of the Module Ncurses.'
+ncursesw                                This wrapper provides access to the functions, macros, global variables and constants
+                                        |   of the ncurses library. These are mapped to a Ruby Module named "Ncurses": Functions
+                                        |   and external variables are implemented as singleton functions of the Module Ncurses.
                                         |__ http://github.com/sup-heliotrope/ncursesw-ruby
 
 necromancer                             Conversion from one object type to another with a bit of black magic.
@@ -3698,8 +3650,8 @@ net-http                                HTTP client api for Ruby.
 net-http-digest_auth                    An implementation of RFC 2617 - Digest Access Authentication
                                         |__ http://github.com/drbrain/net-http-digest_auth
 
-net-http-persistent                     Manages persistent connections using Net::HTTP including a thread pool for
-                                        |   connecting to multiple hosts
+net-http-persistent                     Manages persistent connections using Net::HTTP including a thread pool for connecting
+                                        |   to multiple hosts
                                         |__ https://github.com/drbrain/net-http-persistent
 
 net-http2                               NetHttp2 is an HTTP2 client for Ruby.
@@ -3790,25 +3742,24 @@ nukitori                                Generate reusable XPath schemas with an 
                                         |__ https://github.com/vifreefly/nukitori
 
 numbers_and_words                       Spell out numbers in several languages
-                                        |__ http://github.com/kslazarev/numbers_and_words
+                                        |__ https://github.com/kslazarev/numbers_and_words
 
 numo-gnuplot                            Gnuplot interface for Ruby.
                                         |__ https://github.com/ruby-numo/gnuplot
 
-numo-liblinear                          Numo::Liblinear is a Ruby gem binding to the LIBLINEAR library.
-                                        |   Numo::Liblinear makes to use the LIBLINEAR functions with dataset represented
-                                        |   by Numo::NArray.
+numo-liblinear                          Numo::Liblinear is a Ruby gem binding to the LIBLINEAR library. Numo::Liblinear makes
+                                        |   to use the LIBLINEAR functions with dataset represented by Numo::NArray.
                                         |__ https://github.com/yoshoku/numo-liblinear
 
-numo-libsvm                             Numo::Libsvm is a Ruby gem binding to the LIBSVM library. Numo::Libsvm makes
-                                        |   to use the LIBSVM functions with dataset represented by Numo::NArray.
+numo-libsvm                             Numo::Libsvm is a Ruby gem binding to the LIBSVM library. Numo::Libsvm makes to use
+                                        |   the LIBSVM functions with dataset represented by Numo::NArray.
                                         |__ https://github.com/yoshoku/numo-libsvm
 
 numo-linalg-alt                         Numo::Linalg Alternative (numo-linalg-alt) is an alternative to Numo::Linalg.
                                         |__ https://github.com/yoshoku/numo-linalg-alt
 
-numo-linalg-randsvd                     Numo::Linalg.randsvd is a module function on Numo::Linalg for truncated
-                                        |   singular value decomposition with randomized algorithm.
+numo-linalg-randsvd                     Numo::Linalg.randsvd is a module function on Numo::Linalg for truncated singular value
+                                        |   decomposition with randomized algorithm.
                                         |__ https://github.com/yoshoku/numo-linalg-randsvd
 
 numo-narray-alt                         Numo::NArray Alternative is a project forked from Numo::NArray.
@@ -3817,8 +3768,7 @@ numo-narray-alt                         Numo::NArray Alternative is a project fo
 numo-optimize                           Numo::Optimize provides functions for minimizing objective functions.
                                         |__ https://github.com/yoshoku/numo-optimize
 
-numo-pocketfft                          Numo::Pocketfft provides functions for descrete Fourier Transform based on
-                                        |   pocketfft.
+numo-pocketfft                          Numo::Pocketfft provides functions for descrete Fourier Transform based on pocketfft.
                                         |__ https://github.com/yoshoku/numo-pocketfft
 
 numo-random                             Numo::Random provides random number generation with several distributions for
@@ -3840,12 +3790,12 @@ numruby-stats                           NumRuby: Statistics & probability librar
 numruby-ufunc                           NumRuby: Central ufunc registry and core elementwise ops
                                         |__ https://github.com/RubyNum/numruby-ufunc
 
-oas_core                                Generates OpenAPI Specification (OAS) documents by analyzing and extracting
-                                        |   routes from Rails applications.
+oas_core                                Generates OpenAPI Specification (OAS) documents by analyzing and extracting routes
+                                        |   from Rails applications.
                                         |__ https://github.com/a-chacon/oas_core
 
-oas_rails                               OasRails is a Rails engine for generating automatic interactive documentation
-                                        |   for your Rails APIs.
+oas_rails                               OasRails is a Rails engine for generating automatic interactive documentation for your
+                                        |   Rails APIs.
                                         |__ https://github.com/a-chacon/oas_rails
 
 oauth                                   🔑 OAuth 1.0 / 1.0a Core Ruby implementation
@@ -3887,16 +3837,16 @@ offset_machines                         Bounded per-partition acknowledgement bi
 oj                                      A fast JSON parser and serializer.
                                         |__ http://www.ohler.com/oj
 
-okf                                     'The complete Open Knowledge Format toolkit: an agent skill, a CLI and
-                                        |   library, ranked search, and a live knowledge graph. 100% local.'
+okf                                     The complete Open Knowledge Format toolkit: an agent skill, a CLI and library, ranked
+                                        |   search, and a live knowledge graph. 100% local.
                                         |__ https://github.com/serradura/okf
 
-okf-mcp                                 'A Model Context Protocol server for OKF: discover, orient in, search, and
-                                        |   read knowledge bundles from any MCP-capable agent.'
+okf-mcp                                 A Model Context Protocol server for OKF: discover, orient in, search, and read
+                                        |   knowledge bundles from any MCP-capable agent.
                                         |__ https://github.com/serradura/okf
 
-okf-sqlite3                             'A SQLite storage and full-text search engine for OKF: BM25-ranked, snippeted
-                                        |   search over knowledge bundles.'
+okf-sqlite3                             'A SQLite storage and full-text search engine for OKF: BM25-ranked, snippeted search
+                                        |   over knowledge bundles.'
                                         |__ https://github.com/serradura/okf-gem
 
 oktest                                  a new style testing library
@@ -3971,15 +3921,14 @@ open4                                   open4
 open_router                             Ruby library for OpenRouter API.
                                         |__ https://github.com/OlympiaAI/open_router
 
-open_router_usage_tracker               Track API token usage and cost from multiple LLM providers like OpenRouter,
-                                        |   OpenAI, Google, and more.
+open_router_usage_tracker               Track API token usage and cost from multiple LLM providers like OpenRouter, OpenAI,
+                                        |   Google, and more.
                                         |__ https://github.com/MclPio/open_router_usage_tracker
 
 openai                                  Ruby library to access the OpenAI API
                                         |__ https://gemdocs.org/gems/openai
 
-openclacky                              The most Token-efficient open-source AI Agent — BYOK, Skill-driven,
-                                        |   IM-integrated.
+openclacky                              The most Token-efficient open-source AI Agent — BYOK, Skill-driven, IM-integrated.
                                         |__ https://github.com/clacky-ai/openclacky
 
 openid_connect                          OpenID Connect Server & Client Library
@@ -4033,8 +3982,7 @@ opentelemetry-semantic_conventions      Semantic Convention definitions for Open
 openweathermap                          \U0001F310 Implementation of OpenWeatherMap API.
                                         |__ https://github.com/becauseofprog/openweathermap-ruby
 
-optimist                                Optimist is a commandline option parser for Ruby that just gets out of your
-                                        |   way.
+optimist                                Optimist is a commandline option parser for Ruby that just gets out of your way.
                                         |__ http://manageiq.github.io/optimist/
 
 options                                 options
@@ -4055,23 +4003,22 @@ ore                                     Generate perfect Ruby gems
 originator                              Adds originator attributes to your ActiveRecord models.
                                         |__ https://github.com/AlchemyCMS/originator
 
-orm_adapter                             orm_adapter provides a single point of entry for using basic features of
-                                        |   popular ruby ORMs. Its target audience is gem authors who want to support many
-                                        |   ruby ORMs.
+orm_adapter                             orm_adapter provides a single point of entry for using basic features of popular ruby
+                                        |   ORMs. Its target audience is gem authors who want to support many ruby ORMs.
                                         |__ http://github.com/ianwhite/orm_adapter
 
 orthoses                                Framework for Generate RBS
                                         |__ https://github.com/ksss/orthoses
 
-os                                      Simple and easy way to know if you're on windows or not (reliably), as well as
-                                        |   how many bits the OS is, etc.
+os                                      Simple and easy way to know if you're on windows or not (reliably), as well as how
+                                        |   many bits the OS is, etc.
                                         |__ http://github.com/rdp/os
 
 ostruct                                 Class to build custom data structures, similar to a Hash.
                                         |__ https://github.com/ruby/ostruct
 
-ougai                                   JSON logger compatible with node-bunyan or pino is capable of handling
-                                        |   structured data easily.
+ougai                                   JSON logger compatible with node-bunyan or pino is capable of handling structured data
+                                        |   easily.
                                         |__ https://github.com/tilfin/ougai
 
 outbox_machines                         Delivery ledger for an outbox: claims, leases and attempt identities for Ruby
@@ -4167,8 +4114,8 @@ pastel                                  Terminal strings styling with intuitive 
 path                                    The Path manipulation library
                                         |__ https://github.com/eregon/path
 
-path_expander                           PathExpander helps pre-process command-line arguments expanding directories
-                                        |   into their constituent files
+path_expander                           PathExpander helps pre-process command-line arguments expanding directories into their
+                                        |   constituent files
                                         |__ https://github.com/seattlerb/path_expander
 
 pathname                                Representation of the name of a file or directory on the filesystem
@@ -4204,8 +4151,8 @@ pennyworth                              A command line interface for augmented A
 pericope                                Pericope is a gem for parsing Bible references.
                                         |__ http://github.com/boblail/pericope
 
-pessimize                               Add the pessimistic constraint operator to all gems in your Gemfile,
-                                        |   restricting the maximum update version.
+pessimize                               Add the pessimistic constraint operator to all gems in your Gemfile, restricting the
+                                        |   maximum update version.
                                         |__ https://github.com/joonty/pessimize
 
 pg                                      Pg is the Ruby interface to the PostgreSQL RDBMS
@@ -4223,8 +4170,8 @@ pg_party                                ActiveRecord PostgreSQL Partitioning
 pg_query                                PostgreSQL query parsing and normalization library
                                         |__ https://github.com/pganalyze/pg_query
 
-pg_search                               PgSearch builds Active Record named scopes that take advantage of PostgreSQL's
-                                        |   full text search
+pg_search                               PgSearch builds Active Record named scopes that take advantage of PostgreSQL's full
+                                        |   text search
                                         |__ https://github.com/Casecommons/pg_search
 
 pg_trunk                                Empower PostgreSQL migrations in Rails app
@@ -4266,8 +4213,8 @@ phlex-markdown                          A Markdown view for Phlex
 phlex-rails                             A Phlex adapter for Rails
                                         |__ https://www.phlex.fun
 
-phlex-reactive                          Reactive Phlex components for Rails — Livewire-style actions and live
-                                        |   cross-tab updates, no Stimulus boilerplate.
+phlex-reactive                          Reactive Phlex components for Rails — Livewire-style actions and live cross-tab
+                                        |   updates, no Stimulus boilerplate.
                                         |__ https://github.com/zoolutions/phlex-reactive
 
 phlex-sinatra                           A Phlex adapter for Sinatra
@@ -4300,7 +4247,7 @@ plat4m                                  Runtime system detection.
 platform_agent                          Parse user agent to deduce the platform.
                                         |__ https://github.com/basecamp/platform_agent
 
-playwright-ruby-client                  The Ruby binding of playwright driver 1.64.0
+playwright-ruby-client                  The Ruby binding of playwright driver 1.65.1
                                         |__ https://github.com/YusukeIwaki/playwright-ruby-client
 
 plist                                   All-purpose Property List manipulation library
@@ -4322,19 +4269,17 @@ podcast-buddy                           A simple Ruby command-line tool for drop
 poetry                                  Poetry: the AI-native frontend framework for Rails.
                                         |__ https://poetryui.com
 
-poetry-agent                            'Poetry''s agent surfaces: MCP server, WebMCP runtime, AG-UI relay, and A2UI
-                                        |   catalog and renderer.'
+poetry-agent                            'Poetry''s agent surfaces: MCP server, WebMCP runtime, AG-UI relay, and A2UI catalog
+                                        |   and renderer.'
                                         |__ https://poetryui.com
 
 poetry-charts                           Poetry's chart tier: server-rendered SVG charts for Rails.
                                         |__ https://poetryui.com
 
-poetry-core                             Rails engine and component DSL for Poetry, the AI-native frontend framework
-                                        |   for Rails.
+poetry-core                             Rails engine and component DSL for Poetry, the AI-native frontend framework for Rails.
                                         |__ https://poetryui.com
 
-poetry-extract                          'Domain in, theme out: extract a DESIGN.md + design tokens from any public
-                                        |   website.'
+poetry-extract                          'Domain in, theme out: extract a DESIGN.md + design tokens from any public website.'
                                         |__ https://poetryui.com
 
 poetry-lucide                           Lucide icons for Poetry, vendored and sanitized at a pinned upstream commit.
@@ -4352,8 +4297,8 @@ polyglot                                Augment 'require' to load non-Ruby file 
 pool_machines                           Generation-checked resource-slot checkout, recycling and draining for Ruby
                                         |__ https://github.com/seuros/pool_machines
 
-postgresql_cursor                       ActiveRecord PostgreSQL Adapter extension for using a cursor to return a large
-                                        |   result set
+postgresql_cursor                       ActiveRecord PostgreSQL Adapter extension for using a cursor to return a large result
+                                        |   set
                                         |__ http://github.com/afair/postgresql_cursor
 
 power_assert                            Power Assert for Ruby
@@ -4368,8 +4313,8 @@ pp_sql                                  Beautify SQL output of ActiveRecord#to_s
 pragmater                               A command line interface for managing pragma comments.
                                         |__ https://alchemists.io/projects/pragmater
 
-pragmatic_segmenter                     A rule-based sentence boundary detection gem that works out-of-the-box across
-                                        |   many languages
+pragmatic_segmenter                     A rule-based sentence boundary detection gem that works out-of-the-box across many
+                                        |   languages
                                         |__ https://github.com/diasks2/pragmatic_segmenter
 
 prawn                                   A fast and nimble PDF generator for Ruby
@@ -4378,8 +4323,8 @@ prawn                                   A fast and nimble PDF generator for Ruby
 prawn-table                             Provides tables for PrawnPDF
                                         |__ https://github.com/prawnpdf/prawn-table
 
-predicate                               Predicate provides a simple class and processors to encode and manipulate
-                                        |   (tuple) predicates
+predicate                               Predicate provides a simple class and processors to encode and manipulate (tuple)
+                                        |   predicates
                                         |__ http://github.com/enspirit/predicate
 
 premailer                               Preflight for HTML e-mail.
@@ -4421,8 +4366,7 @@ proc_to_ast                             Convert Proc object to AST::Node
 process-metrics                         Provide detailed OS-specific process metrics.
                                         |__ https://github.com/socketry/process-metrics
 
-process_executer                        Enhanced subprocess execution with timeouts, output capture, and flexible
-                                        |   redirection
+process_executer                        Enhanced subprocess execution with timeouts, output capture, and flexible redirection
                                         |__ https://github.com/main-branch/process_executer
 
 progress                                Show progress of long running tasks
@@ -4434,12 +4378,11 @@ progress_bar                            Simple Progress Bar for output to a term
 progressbar                             Ruby/ProgressBar is a flexible text progress bar library for Ruby.
                                         |__ https://github.com/jfelchner/ruby-progressbar
 
-prometheus-client                       A suite of instrumentation metric primitivesthat can be exposed through a web
-                                        |   services interface.
+prometheus-client                       A suite of instrumentation metric primitivesthat can be exposed through a web services
+                                        |   interface.
                                         |__ https://github.com/prometheus/client_ruby
 
-prompt_manager                          Parse YAML metadata from markdown prompts with shell expansion and ERB
-                                        |   rendering
+prompt_manager                          Parse YAML metadata from markdown prompts with shell expansion and ERB rendering
                                         |__ https://github.com/MadBomber/prompt_manager
 
 prompt_objects                          LLM-backed entities as first-class autonomous objects
@@ -4525,8 +4468,8 @@ pundit                                  OO authorization for Rails
 pycall                                  pycall
                                         |__ https://github.com/red-data-tools/pycall.rb
 
-qualm                                   'The subjective gate for Impatient Programming: no PR merges while a reviewer
-                                        |   would ask for the change to be simplified'
+qualm                                   'The subjective gate for Impatient Programming: no PR merges while a reviewer would
+                                        |   ask for the change to be simplified'
                                         |__ https://github.com/tools4imps/qualm
 
 query_count                             SQL queries counter for Rails apps
@@ -4565,8 +4508,7 @@ rack-mini-profiler                      Profiles loading speed for rack applicat
 rack-oauth2                             OAuth 2.0 Server & Client Library - Both Bearer token type are supported
                                         |__ https://github.com/nov/rack-oauth2
 
-rack-protection                         Protect against typical web attacks, works with all Rack apps, including
-                                        |   Rails.
+rack-protection                         Protect against typical web attacks, works with all Rack apps, including Rails.
                                         |__ https://sinatrarb.com/protection/
 
 rack-proxy                              A request/response rewriting HTTP proxy. A Rack app.
@@ -4599,8 +4541,8 @@ ractor-local_variable                   Ractor-local storage
 ractor-pipeline                         A DSL to build stream processing pipelines with Ractors.
                                         |__ https://github.com/ko1/ractor-pipeline
 
-ractor-pool                             A thread-safe, lock-free pool of Ractor workers with coordinator or
-                                        |   round-robin dispatch for distributing work
+ractor-pool                             A thread-safe, lock-free pool of Ractor workers with coordinator or round-robin
+                                        |   dispatch for distributing work
                                         |__ https://github.com/joshuay03/ractor-pool
 
 ractor-server                           Ractor based communication inspired by GenServer.
@@ -4642,15 +4584,15 @@ ragdoll-cli                             Unified Text-Based RAG CLI for Cross-Mod
 ragdoll-rails                           Rails engine for Ragdoll unified text-based RAG system
                                         |__ https://github.com/MadBomber/ragdoll-rails
 
-raif                                    Raif (Ruby AI Framework) is a Rails engine that helps you add AI-powered
-                                        |   features to your Rails apps, such as tasks, conversations, and agents.
+raif                                    Raif (Ruby AI Framework) is a Rails engine that helps you add AI-powered features to
+                                        |   your Rails apps, such as tasks, conversations, and agents.
                                         |__ https://github.com/cultivatelabs/raif
 
 rails                                   Full-stack web application framework.
                                         |__ https://rubyonrails.org
 
-rails-ai-context                        Stop AI from guessing your Rails app. 35 tools give coding agents ground truth
-                                        |   - schema, models, routes, conventions - on demand. MCP or CLI.
+rails-ai-context                        Stop AI from guessing your Rails app. 35 tools give coding agents ground truth -
+                                        |   schema, models, routes, conventions - on demand. MCP or CLI.
                                         |__ https://github.com/crisnahine/rails-ai-context
 
 rails-data-migrations                   Run your data migration tasks in a db:migrate-like manner
@@ -4678,21 +4620,21 @@ rails-hyperdrive                        Dev-only Rails engine that bootstraps an
                                         |   guidelines, agents, and commands for AI coding agents.
                                         |__ https://github.com/rails-hyperdrive/rails-hyperdrive
 
-rails-llm                               RailsLLM integrates the llm.rb runtime and its features into Rails. RailsLLM
-                                        |   extends the builtin ActiveRecord support available to the llm.rb runtime with
-                                        |   a Rails integration that includes generators for getting set up quickly, and
-                                        |   an engine for a stream-capable chat interface that can be extended with your
-                                        |   own tools. The llm.rb runtime runs on Ruby's standard library by default.
-                                        |   loads optional pieces only when needed, and offers a single runtime for
-                                        |   providers, agents, tools, skills, MCP, A2A (Agent2Agent), RAG (vector stores &
-                                        |   embeddings), streaming, files, and persisted state.
+rails-llm                               RailsLLM integrates the llm.rb runtime and its features into Rails. RailsLLM extends
+                                        |   the builtin ActiveRecord support available to the llm.rb runtime with a Rails
+                                        |   integration that includes generators for getting set up quickly, and an engine for a
+                                        |   stream-capable chat interface that can be extended with your own tools. The llm.rb
+                                        |   runtime runs on Ruby's standard library by default. loads optional pieces only when
+                                        |   needed, and offers a single runtime for providers, agents, tools, skills, MCP, A2A
+                                        |   (Agent2Agent), RAG (vector stores & embeddings), streaming, files, and persisted
+                                        |   state.
                                         |__ https://github.com/llmrb/rails-llm
 
 rails-mcp-server                        MCP server for Rails projects
                                         |__ https://github.com/maquina-app/rails-mcp-server
 
-rails-observers                         ActiveModel::Observer, ActiveRecord::Observer and
-                                        |   ActionController::Caching::Sweeper extracted from Rails.
+rails-observers                         ActiveModel::Observer, ActiveRecord::Observer and ActionController::Caching::Sweeper
+                                        |   extracted from Rails.
                                         |__ https://github.com/rails/rails-observers
 
 rails-pg-extras                         Rails PostgreSQL performance database insights
@@ -4704,8 +4646,7 @@ rails-pg-extras-mcp                     MCP interface for rails-pg-extras
 rails_admin                             Admin for Rails
                                         |__ https://github.com/railsadminteam/rails_admin
 
-rails_agent_server                      A persistent Rails server for AI agents that avoids boot overhead for repeated
-                                        |   queries
+rails_agent_server                      A persistent Rails server for AI agents that avoids boot overhead for repeated queries
                                         |__ https://github.com/andyw8/rails_agent_server
 
 rails_ai                                AI toolkit deeply integrated into Rails applications
@@ -4720,8 +4661,8 @@ rails_best_practices                    a code metric tool for rails codes.
 rails_charts                            One more solution to create charts in Ruby on Rails application
                                         |__ https://github.com/railsjazz/rails_charts
 
-rails_console_pro                       Enhanced Rails console with schema inspection, SQL explain, association
-                                        |   navigation, and beautiful formatting
+rails_console_pro                       Enhanced Rails console with schema inspection, SQL explain, association navigation,
+                                        |   and beautiful formatting
                                         |__ https://github.com/harshumaretiya/rails_console_pro
 
 rails_failover                          Failover for ActiveRecord and Redis
@@ -4733,12 +4674,11 @@ rails_live_reload                       Ruby on Rails Live Reload
 rails_multisite                         Multi tenancy support for Rails
                                         |__ https://rubygems.org/gems/rails_multisite
 
-rails_performance                       Simple Rails Performance tracker. Alternative to the NewRelic, Datadog or
-                                        |   other services.
+rails_performance                       Simple Rails Performance tracker. Alternative to the NewRelic, Datadog or other
+                                        |   services.
                                         |__ https://github.com/igorkasyanchuk/rails_performance
 
-rails_preflight                         'Static pre-upgrade audit for Rails apps: what stands between this app and
-                                        |   Rails X.'
+rails_preflight                         'Static pre-upgrade audit for Rails apps: what stands between this app and Rails X.'
                                         |__ https://github.com/aslam/rails-preflight
 
 rails_prompts                           Manage AI prompts in Rails applications with ERB templates
@@ -4747,8 +4687,7 @@ rails_prompts                           Manage AI prompts in Rails applications 
 rails_pulse                             Self-hosted performance monitoring engine for Rails apps.
                                         |__ https://railspulse.com
 
-rails_semantic_logger                   High-performance, asynchronous structured logging that replaces the Rails
-                                        |   logger.
+rails_semantic_logger                   High-performance, asynchronous structured logging that replaces the Rails logger.
                                         |__ https://logger.reidmorrison.com
 
 rails_skills                            Organize AI skills for Rails projects, shared between Claude and Codex
@@ -4781,8 +4720,8 @@ rake                                    Rake is a Make-like program implemented 
 rake-compiler                           Rake-based Ruby Extension (C, Java) task generator.
                                         |__ https://github.com/rake-compiler/rake-compiler
 
-rake-compiler-dock                      Easy to use and reliable cross compiler environment for building Windows and
-                                        |   Linux binary gems.
+rake-compiler-dock                      Easy to use and reliable cross compiler environment for building Windows and Linux
+                                        |   binary gems.
                                         |__ https://github.com/rake-compiler/rake-compiler-dock
 
 ralph.rb                                Autonomous agentic loop for Claude Code, Codex & OpenCode
@@ -4830,8 +4769,7 @@ rbtree                                  A sorted associative collection.
 rbvmomi2                                Ruby interface to the VMware vSphere API
                                         |__ https://github.com/ManageIQ/rbvmomi2
 
-rchardet                                Character encoding auto-detection in Ruby. As smart as your browser. Open
-                                        |   source.
+rchardet                                Character encoding auto-detection in Ruby. As smart as your browser. Open source.
                                         |__ https://github.com/jmhodges/rchardet
 
 rdf                                     A Ruby library for working with Resource Description Framework (RDF) data.
@@ -4855,13 +4793,12 @@ readline                                Loader for "readline".
 readword                                Turn Word .doc and .docx files into Markdown, in plain Ruby.
                                         |__ https://github.com/urbullet/readword
 
-recursive-open-struct                   OpenStruct subclass that returns nested hash attributes as
-                                        |   RecursiveOpenStructs
+recursive-open-struct                   OpenStruct subclass that returns nested hash attributes as RecursiveOpenStructs
                                         |__ https://github.com/aetherknight/recursive-open-struct
 
 red-candle                              Ruby gem for running state-of-the-art language models locally. Access LLMs,
-                                        |   embeddings, rerankers, and NER models directly from Ruby using Rust-powered
-                                        |   Candle with Metal/CUDA acceleration.
+                                        |   embeddings, rerankers, and NER models directly from Ruby using Rust-powered Candle
+                                        |   with Metal/CUDA acceleration.
                                         |__ https://github.com/scientist-labs/red-candle
 
 redcarpet                               Markdown that smells nice
@@ -4900,8 +4837,7 @@ refine_export                           Makes refinements accessible with `using
 refinements                             A collection of core object refinements.
                                         |__ https://alchemists.io/projects/refinements
 
-reform                                  Form object decoupled from models with validation, population and
-                                        |   presentation.
+reform                                  Form object decoupled from models with validation, population and presentation.
                                         |__ https://github.com/trailblazer/reform
 
 refract                                 Ruby code rewriter.
@@ -4931,8 +4867,8 @@ reline                                  Alternative GNU Readline or Editline imp
 repl_type_completor                     Type based completion for REPL.
                                         |__ https://github.com/ruby/repl_type_completor
 
-representable                           Renders and parses JSON/XML/YAML documents from and to Ruby objects. Includes
-                                        |   plain properties, collections, nesting, coercion and more.
+representable                           Renders and parses JSON/XML/YAML documents from and to Ruby objects. Includes plain
+                                        |   properties, collections, nesting, coercion and more.
                                         |__ https://github.com/trailblazer/representable/
 
 request_store                           RequestStore gives you per-request global storage.
@@ -4941,8 +4877,7 @@ request_store                           RequestStore gives you per-request globa
 requestkit                              Local HTTP request toolkit
                                         |__ https://requestkit.railsdesigner.com/
 
-require-hooks                           Require Hooks provide infrastructure for intercepting require/load calls in
-                                        |   Ruby.
+require-hooks                           Require Hooks provide infrastructure for intercepting require/load calls in Ruby.
                                         |__ https://github.com/ruby-next/require-hooks
 
 require_all                             A wonderfully simple way to load your code
@@ -4982,19 +4917,18 @@ resque                                  Resque is a Redis-backed queueing system
 resque-pool                             quickly and easily fork a pool of resque workers
                                         |__ http://github.com/resque/resque-pool
 
-rest-client                             Simple HTTP and REST client for Ruby, inspired by microframework syntax for
-                                        |   specifying actions.
+rest-client                             Simple HTTP and REST client for Ruby, inspired by microframework syntax for specifying
+                                        |   actions.
                                         |__ https://github.com/rest-client/rest-client
 
 retest                                  A simple command line tool to watch file change and run its matching spec.
                                         |__ https://github.com/AlexB52/retest
 
-rethinkdb                               This package provides the Ruby driver library for the RethinkDB database
-                                        |   server.
+rethinkdb                               This package provides the Ruby driver library for the RethinkDB database server.
                                         |__ https://rethinkdb.com
 
-retriable                               Retriable is a simple DSL to retry failed code blocks with randomized
-                                        |   exponential backoff
+retriable                               Retriable is a simple DSL to retry failed code blocks with randomized exponential
+                                        |   backoff
                                         |__ https://github.com/kamui/retriable
 
 reverse_markdown                        Convert html code into markdown.
@@ -5048,8 +4982,7 @@ robot_lab                               Ruby framework for building and orchestr
 robot_lab-a2a                           Agent2Agent (A2A) protocol adapter for RobotLab
                                         |__ https://github.com/MadBomber/robot_lab-a2a
 
-robot_lab-am                            Watches terminal, git, and Claude Code activity to infer what you're working
-                                        |   on.
+robot_lab-am                            Watches terminal, git, and Claude Code activity to infer what you're working on.
                                         |__ https://github.com/MadBomber/robot_lab-am
 
 robot_lab-audit                         SQLite-backed execution audit log for RobotLab via the Hook system.
@@ -5088,8 +5021,8 @@ robot_wars                              Turn-based last-robot-standing game for 
 roda                                    Routing tree web toolkit
                                         |__ https://roda.jeremyevans.net
 
-rodf                                    This is a library for writing to ODF output from Ruby. It mainly focuses
-                                        |   creating ODS spreadsheets.
+rodf                                    This is a library for writing to ODF output from Ruby. It mainly focuses creating ODS
+                                        |   spreadsheets.
                                         |__ https://github.com/thiagoarrais/rodf
 
 rogue_machines                          Fault injection and chaos engineering for Ruby
@@ -5185,12 +5118,11 @@ rss                                     Family of libraries that support various
 rswag                                   OpenAPI (formerly named Swagger) tooling for Rails APIs
                                         |__ https://github.com/rswag/rswag
 
-rswag-api                               A Rails Engine that exposes OpenAPI (formerly called Swagger) files as JSON
-                                        |   endpoints
+rswag-api                               A Rails Engine that exposes OpenAPI (formerly called Swagger) files as JSON endpoints
                                         |__ https://github.com/rswag/rswag
 
-rswag-specs                             An OpenAPI-based (formerly called Swagger) DSL for rspec-rails & accompanying
-                                        |   rake task for generating OpenAPI specification files
+rswag-specs                             An OpenAPI-based (formerly called Swagger) DSL for rspec-rails & accompanying rake
+                                        |   task for generating OpenAPI specification files
                                         |__ https://github.com/rswag/rswag
 
 rswag-ui                                A Rails Engine that includes swagger-ui and powers it from configured OpenAPI
@@ -5203,8 +5135,8 @@ rtesseract                              Ruby library for working with the Tesser
 rtlcss                                  A wrapper around the rtlcss npm package to flip CSS direction in Ruby
                                         |__ https://github.com/discourse/rtlcss
 
-rubino-agent                            A lightweight Ruby coding and automation agent with persistent memory,
-                                        |   sessions, and context compaction
+rubino-agent                            A lightweight Ruby coding and automation agent with persistent memory, sessions, and
+                                        |   context compaction
                                         |__ https://github.com/Jhonnyr97/rubino-agent
 
 rubocop                                 Automatic Ruby code style checking tool.
@@ -5365,8 +5297,8 @@ ruby_llm-contract                       Contracts + Evals for ruby_llm
 ruby_llm-dagcache                       VCR cassettes for RubyLLM agent trajectories
                                         |__ https://github.com/itstheraj/ruby_llm-dagcache
 
-ruby_llm-docker                         Docker management tools for RubyLLM - comprehensive container, image, network,
-                                        |   and volume operations
+ruby_llm-docker                         Docker management tools for RubyLLM - comprehensive container, image, network, and
+                                        |   volume operations
                                         |__ https://github.com/afstanton/ruby_llm-docker
 
 ruby_llm-instructor                     Structured outputs for LLMs in Ruby, powered by RubyLLM and Can be used with
@@ -5397,15 +5329,13 @@ ruby_llm-providers-claude_code          RubyLLM provider that drives the Claude 
 ruby_llm-providers-codex                RubyLLM provider that drives the OpenAI Codex agent through `codex exec`.
                                         |__ https://github.com/madbomber/ruby_llm-providers-codex
 
-ruby_llm-providers-copilot              RubyLLM provider that drives the GitHub Copilot CLI agent in non-interactive
-                                        |   mode.
+ruby_llm-providers-copilot              RubyLLM provider that drives the GitHub Copilot CLI agent in non-interactive mode.
                                         |__ https://github.com/madbomber/ruby_llm-providers-copilot
 
 ruby_llm-providers-lms                  RubyLLM provider for LM Studio.
                                         |__ https://github.com/madbomber/ruby_llm-providers-lms
 
-ruby_llm-red_candle                     Red Candle provider for RubyLLM - local LLM execution using quantized GGUF
-                                        |   models
+ruby_llm-red_candle                     Red Candle provider for RubyLLM - local LLM execution using quantized GGUF models
                                         |__ https://github.com/scientist-labs/ruby_llm-red_candle
 
 ruby_llm-registry                       Production-grade prompt lifecycle management for RubyLLM
@@ -5429,8 +5359,8 @@ ruby_llm-skills                         Agent Skills extension for RubyLLM
 ruby_llm-team                           Team collaboration for RubyLLM: delegate work to named coworkers.
                                         |__ https://github.com/jetthoughts/ruby_llm-team
 
-ruby_llm-template                       Template management system for RubyLLM - organize and reuse ERB templates for
-                                        |   AI chat interactions
+ruby_llm-template                       Template management system for RubyLLM - organize and reuse ERB templates for AI chat
+                                        |   interactions
                                         |__ https://github.com/danielfriis/ruby_llm-template
 
 ruby_llm-test                           Test application logic by stubbing responses from a RubyLLM::Provider.
@@ -5445,19 +5375,18 @@ ruby_llm-tribunal                       LLM evaluation framework for Ruby
 ruby_llm-ups                            ups.dev integration for RubyLLM
                                         |__ https://github.com/codenamev/ruby_llm-ups
 
-ruby_llm_mesh                           Sovereign multi-provider AI mesh with native FFI core, circuit-breaking, and
-                                        |   cloud failover for Ruby & Rails
+ruby_llm_mesh                           Sovereign multi-provider AI mesh with native FFI core, circuit-breaking, and cloud
+                                        |   failover for Ruby & Rails
                                         |__ https://github.com/theworker02/ruby_llm_mesh
 
-ruby_llm_swarm                          Fork of RubyLLM with features to power Swarm, a multi-agent orchestration
-                                        |   framework.
+ruby_llm_swarm                          Fork of RubyLLM with features to power Swarm, a multi-agent orchestration framework.
                                         |__ https://github.com/parruda/ruby_llm
 
 ruby_llm_swarm-mcp                      A RubyLLM MCP Client
                                         |__ https://www.rubyllm-mcp.com
 
-ruby_parser                             ruby_parser (RP) is a ruby parser written in pure ruby (utilizing racc--which
-                                        |   does by default use a C extension)
+ruby_parser                             ruby_parser (RP) is a ruby parser written in pure ruby (utilizing racc--which does by
+                                        |   default use a C extension)
                                         |__ https://github.com/seattlerb/ruby_parser
 
 ruby_rich                               Rich text formatting and console output for Ruby
@@ -5487,9 +5416,8 @@ rubygems-generate_index                 Generates the index files for a gem serv
 rubygems-tasks                          Rake tasks for building and releasing Ruby Gems.
                                         |__ https://github.com/postmodern/rubygems-tasks#readme
 
-rubygems-update                         RubyGems is a package management framework for Ruby. This gem is downloaded
-                                        |   and installed by `gem update --system`, so that the `gem` CLI can update
-                                        |   itself.
+rubygems-update                         RubyGems is a package management framework for Ruby. This gem is downloaded and
+                                        |   installed by `gem update --system`, so that the `gem` CLI can update itself.
                                         |__ https://guides.rubygems.org
 
 rubyllm-semantic_router                 Semantic routing for RubyLLM multi-agent systems
@@ -5525,21 +5453,20 @@ rugal                                   Genetic algorithms for ruby
 rugged                                  Rugged is a Ruby binding to the libgit2 linkable library
                                         |__ https://github.com/libgit2/rugged
 
-rumale                                  Rumale is a machine learning library in Ruby. Rumale supports Support Vector
-                                        |   Machine, Logistic Regression, Multi-layer Perceptron, Naive Bayes, Decision
-                                        |   Tree, Random Forest, K-Means, Gaussian Mixture Model, DBSCAN, Principal
-                                        |   Component Analysis, and many other algorithms.
+rumale                                  Rumale is a machine learning library in Ruby. Rumale supports Support Vector Machine,
+                                        |   Logistic Regression, Multi-layer Perceptron, Naive Bayes, Decision Tree, Random
+                                        |   Forest, K-Means, Gaussian Mixture Model, DBSCAN, Principal Component Analysis, and
+                                        |   many other algorithms.
                                         |__ https://github.com/yoshoku/rumale
 
 rumale-clustering                       Rumale::Clustering provides cluster analysis algorithms with Rumale interface.
                                         |__ https://github.com/yoshoku/rumale
 
-rumale-core                             Rumale::Core provides base classes and utility functions for implementing
-                                        |   machine learning algorithm with Rumale interface.
+rumale-core                             Rumale::Core provides base classes and utility functions for implementing machine
+                                        |   learning algorithm with Rumale interface.
                                         |__ https://github.com/yoshoku/rumale
 
-rumale-decomposition                    Rumale::Decomposition provides matrix decomposition algorithms with Rumale
-                                        |   interface
+rumale-decomposition                    Rumale::Decomposition provides matrix decomposition algorithms with Rumale interface
                                         |__ https://github.com/yoshoku/rumale
 
 rumale-ensemble                         Rumale::Ensemble provides ensemble learning algorithms with Rumale interface.
@@ -5548,16 +5475,14 @@ rumale-ensemble                         Rumale::Ensemble provides ensemble learn
 rumale-evaluation_measure               Rumale::EvaluationMeasure provides evaluation measures with Rumale interface.
                                         |__ https://github.com/yoshoku/rumale
 
-rumale-feature_extraction               Rumale::FeatureExtraction provides feature extraction methods with Rumale
+rumale-feature_extraction               Rumale::FeatureExtraction provides feature extraction methods with Rumale interface.
+                                        |__ https://github.com/yoshoku/rumale
+
+rumale-kernel_approximation             Rumale::KernelApproximation provides kernel approximation algorithms with Rumale
                                         |   interface.
                                         |__ https://github.com/yoshoku/rumale
 
-rumale-kernel_approximation             Rumale::KernelApproximation provides kernel approximation algorithms with
-                                        |   Rumale interface.
-                                        |__ https://github.com/yoshoku/rumale
-
-rumale-kernel_machine                   Rumale::KernelMachine provides kernel method-based algorithms with Rumale
-                                        |   interface.
+rumale-kernel_machine                   Rumale::KernelMachine provides kernel method-based algorithms with Rumale interface.
                                         |__ https://github.com/yoshoku/rumale
 
 rumale-linear_model                     Rumale::LinearModel provides linear model algorithms with Rumale interface.
@@ -5566,35 +5491,33 @@ rumale-linear_model                     Rumale::LinearModel provides linear mode
 rumale-manifold                         Rumale::Manifold provides data embedding algorithms with Rumale interface.
                                         |__ https://github.com/yoshoku/rumale
 
-rumale-metric_learning                  Rumale::MetricLearning provides metric learning algorithms with Rumale
-                                        |   interface.
+rumale-metric_learning                  Rumale::MetricLearning provides metric learning algorithms with Rumale interface.
                                         |__ https://github.com/yoshoku/rumale
 
-rumale-model_selection                  Rumale::ModelSelection provides model validation techniques with Rumale
-                                        |   interface.
+rumale-model_selection                  Rumale::ModelSelection provides model validation techniques with Rumale interface.
                                         |__ https://github.com/yoshoku/rumale
 
 rumale-naive_bayes                      Rumale::NaiveBayes provides naive bayes models with Rumale interface.
                                         |__ https://github.com/yoshoku/rumale
 
-rumale-nearest_neighbors                Rumale::NearestNeighbors provides classifier and regression based on nearest
-                                        |   neighbors rule with Rumale interface.
+rumale-nearest_neighbors                Rumale::NearestNeighbors provides classifier and regression based on nearest neighbors
+                                        |   rule with Rumale interface.
                                         |__ https://github.com/yoshoku/rumale
 
 rumale-neural_network                   Rumale::NeuralNetwork provides classifiers and regression algorithms based on
-                                        |   multi-layer perceptron, radial basis function network, and random vector
-                                        |   functional link network in the Rumale interface.
+                                        |   multi-layer perceptron, radial basis function network, and random vector functional
+                                        |   link network in the Rumale interface.
                                         |__ https://github.com/yoshoku/rumale
 
-rumale-pipeline                         Rumale::Pipeline provides classes for chaining transformers and estimators
-                                        |   with Rumale interface.
+rumale-pipeline                         Rumale::Pipeline provides classes for chaining transformers and estimators with Rumale
+                                        |   interface.
                                         |__ https://github.com/yoshoku/rumale
 
 rumale-preprocessing                    Rumale::Preprocessing provides preprocessing techniques with Rumale interface.
                                         |__ https://github.com/yoshoku/rumale
 
-rumale-tree                             Rumale::Tree provides classifier and regression based on decision tree
-                                        |   algorithms with Rumale interface.
+rumale-tree                             Rumale::Tree provides classifier and regression based on decision tree algorithms with
+                                        |   Rumale interface.
                                         |__ https://github.com/yoshoku/rumale
 
 runbook                                 Write beautiful, executable runbooks for conducting system operations.
@@ -5609,8 +5532,8 @@ runsheets                               Executable runbooks: markdown steps rend
 rupkl                                   Pkl parser for Ruby
                                         |__ https://github.com/taichi-ishitani/rupkl
 
-safe_yaml                               SameYAML provides an alternative implementation of YAML.load suitable for
-                                        |   accepting user input in Ruby applications.
+safe_yaml                               SameYAML provides an alternative implementation of YAML.load suitable for accepting
+                                        |   user input in Ruby applications.
                                         |__ https://github.com/dtao/safe_yaml
 
 safely_block                            Rescue and report exceptions in non-critical code
@@ -5626,8 +5549,8 @@ sail                                    Sail is a lightweight Rails engine that 
                                         |   configuration settings on a live Rails app.
                                         |__ https://github.com/vinistock/sail
 
-samovar                                 Samovar is a flexible option parser excellent support for sub-commands and
-                                        |   help documentation.
+samovar                                 Samovar is a flexible option parser excellent support for sub-commands and help
+                                        |   documentation.
                                         |__ https://github.com/ioquatix/samovar
 
 sanitize                                Allowlist-based HTML and CSS sanitizer.
@@ -5681,15 +5604,14 @@ searchkick                              Intelligent search made easy with Rails 
 securerandom                            Interface for secure random number generator.
                                         |__ https://github.com/ruby/securerandom
 
-selenium-webdriver                      Selenium is a browser automation tool for automated testing of webapps and
-                                        |   more
+selenium-webdriver                      Selenium is a browser automation tool for automated testing of webapps and more
                                         |__ https://selenium.dev
 
 self_agency                             LLM-powered runtime method generation for Ruby classes
                                         |__ https://github.com/madbomber/self_agency
 
-selma                                   Selma selects and matches HTML nodes using CSS rules. Backed by Rust's
-                                        |   lol_html parser.
+selma                                   Selma selects and matches HTML nodes using CSS rules. Backed by Rust's lol_html
+                                        |   parser.
                                         |__ https://rubygems.org/gems/selma
 
 semantic                                Semantic Version utility class
@@ -5710,18 +5632,18 @@ semian                                  Bulkheading for Ruby with SysV semaphore
 semian-postgres                         Semian adapter for Postgres
                                         |__ https://github.com/mschoenlaub/semian-postgres
 
-senren-ui                               Rails-native UI component library with ViewComponent, Hotwire, Tailwind, and
-                                        |   AI-agent skill files.
+senren-ui                               Rails-native UI component library with ViewComponent, Hotwire, Tailwind, and AI-agent
+                                        |   skill files.
                                         |__ https://www.senren-ui.dev/
 
 sentry-rails                            A gem that provides Rails integration for the Sentry error logger
-                                        |__ https://github.com/getsentry/sentry-ruby/tree/7.2.0/sentry-rails
+                                        |__ https://github.com/getsentry/sentry-ruby/tree/7.3.0/sentry-rails
 
 sentry-ruby                             A gem that provides a client interface for the Sentry error logger
-                                        |__ https://github.com/getsentry/sentry-ruby/tree/7.2.0/sentry-ruby
+                                        |__ https://github.com/getsentry/sentry-ruby/tree/7.3.0/sentry-ruby
 
 sentry-sidekiq                          A gem that provides Sidekiq integration for the Sentry error logger
-                                        |__ https://github.com/getsentry/sentry-ruby/tree/7.2.0/sentry-sidekiq
+                                        |__ https://github.com/getsentry/sentry-ruby/tree/7.3.0/sentry-sidekiq
 
 sequel                                  The Database Toolkit for Ruby
                                         |__ https://sequel.jeremyevans.net
@@ -5756,8 +5678,8 @@ servolux                                A collection of tools for working with p
 set                                     Provides a class to deal with collections of unordered, unique values
                                         |__ https://github.com/ruby/set
 
-sexp_processor                          sexp_processor branches from ParseTree bringing all the generic sexp
-                                        |   processing tools with it
+sexp_processor                          sexp_processor branches from ParseTree bringing all the generic sexp processing tools
+                                        |   with it
                                         |__ https://github.com/seattlerb/sexp_processor
 
 sexpr                                   A compilation framework around s-expressions
@@ -5811,8 +5733,8 @@ sidekiq-limit_fetch                     Sidekiq strategy to support queue limits
 sidekiq-scheduler                       Light weight job scheduling extension for Sidekiq
                                         |__ https://sidekiq-scheduler.github.io/sidekiq-scheduler/
 
-signalize                               A Ruby port of Signals, providing reactive variables, derived computed state,
-                                        |   side effect callbacks, and batched updates.
+signalize                               A Ruby port of Signals, providing reactive variables, derived computed state, side
+                                        |   effect callbacks, and batched updates.
                                         |__ https://codeberg.org/jaredwhite/signalize
 
 signet                                  Signet is an OAuth 1.0 / OAuth 2.0 implementation.
@@ -5852,8 +5774,8 @@ simple_oauth                            Simply builds and verifies OAuth 1.0 hea
 simple_po_parser                        A simple PO file to ruby hash parser
                                         |__ http://github.com/experteer/simple_po_parser
 
-simple_rag                              Simple Rag is a lightweight library that transforms any Ruby project into a
-                                        |   simple RAG application.
+simple_rag                              Simple Rag is a lightweight library that transforms any Ruby project into a simple RAG
+                                        |   application.
                                         |__ https://rubygems.org/gems/simple_rag
 
 simplecov                               Code coverage for Ruby
@@ -5904,8 +5826,8 @@ sirop                                   Sirop: Ruby code rewriter
 site_prism                              A Page Object Model DSL for Capybara
                                         |__ https://github.com/site-prism/site_prism
 
-site_prism-all_there                    An extension to SitePrism that enables you to recurse through SitePrism Pages
-                                        |   and Sections
+site_prism-all_there                    An extension to SitePrism that enables you to recurse through SitePrism Pages and
+                                        |   Sections
                                         |__ https://github.com/site-prism/site_prism-all_there
 
 sitepress-core                          An embeddable file-backed content management system.
@@ -5920,9 +5842,8 @@ sitepress-server                        Sitepress rack app for stand-alone of em
 sixarm_ruby_unaccent                    SixArm.com → Ruby → Unaccent
                                         |__ http://sixarm.com/
 
-sketches                                Sketches allows you to create and edit Ruby code from the comfort of your
-                                        |   editor, while having it safely reloaded in IRB whenever changes to the code
-                                        |   are saved.
+sketches                                Sketches allows you to create and edit Ruby code from the comfort of your editor,
+                                        |   while having it safely reloaded in IRB whenever changes to the code are saved.
                                         |__ http://sketches.rubyforge.org/
 
 skjvs                                   string key json value storage
@@ -5965,8 +5886,8 @@ smart_message                           An abstraction to protect message conten
 smart_properties                        SmartProperties – Ruby accessors on steroids
                                         |__ https://rubygems.org/gems/smart_properties
 
-smarter_csv                             Fastest end-to-end CSV ingestion for Ruby with smart defaults and Rails-ready
-                                        |   hash output
+smarter_csv                             Fastest end-to-end CSV ingestion for Ruby with smart defaults and Rails-ready hash
+                                        |   output
                                         |__ https://github.com/tilo/smarter_csv
 
 smith-agents                            Workflow-first multi-agent orchestration for Ruby
@@ -6049,8 +5970,8 @@ spreadsheet                             The Spreadsheet Library is designed to r
                                         |__ https://github.com/zdavatz/spreadsheet
 
 spreadsheet_architect                   Spreadsheet Architect is a library that allows you to create XLSX, ODS, or CSV
-                                        |   spreadsheets easily from ActiveRecord relations, Plain Ruby classes, or
-                                        |   predefined data.
+                                        |   spreadsheets easily from ActiveRecord relations, Plain Ruby classes, or predefined
+                                        |   data.
                                         |__ https://github.com/westonganger/spreadsheet_architect
 
 spring                                  Rails application preloader
@@ -6074,15 +5995,14 @@ sqa-tai                                 SQA::TAI - Technical Analysis Indicators
 sqlite-vec                              A vector search SQLite extension.
                                         |__ https://github.com/TODO
 
-sqlite3                                 Ruby library to interface with the SQLite3 database engine
-                                        |   (http://www.sqlite.org).
+sqlite3                                 Ruby library to interface with the SQLite3 database engine (http://www.sqlite.org).
                                         |__ https://github.com/sparklemotion/sqlite3-ruby
 
 squasher                                Squash your old migrations
                                         |__ https://github.com/jalkoby/squasher
 
-squishling                              'Elastic Ruby classes with LLM batteries included: zero-code integrations,
-                                        |   graceful error rescue, and code only where it''s worth maintaining.'
+squishling                              Elastic Ruby classes with LLM batteries included: zero-code integrations, graceful
+                                        |   error rescue, and code only where it's worth maintaining.
                                         |__ https://github.com/Coolhand-Labs/squishling
 
 sshkey                                  SSH private/public key generator in Ruby
@@ -6106,8 +6026,8 @@ stampeded                               A polyglot job processor built on Postgr
 standard                                Ruby Style Guide, with linter & automatic code fixer
                                         |__ https://github.com/standardrb/standard
 
-standard-custom                         Plugin containing implementations of custom cops that are bundled as defaults
-                                        |   in Standard Ruby
+standard-custom                         Plugin containing implementations of custom cops that are bundled as defaults in
+                                        |   Standard Ruby
                                         |__ https://github.com/standardrb/standard-custom
 
 standard-performance                    Standard Ruby Plugin providing configuration for rubocop-performance
@@ -6116,8 +6036,7 @@ standard-performance                    Standard Ruby Plugin providing configura
 standardrb                              Alias for the standard gem, which has a standardrb binary
                                         |__ https://github.com/testdouble/standardrb
 
-standardwebhooks                        Library for creating and verifying webhook signatures for the Standard Webhook
-                                        |   spec.
+standardwebhooks                        Library for creating and verifying webhook signatures for the Standard Webhook spec.
                                         |__ https://rubygems.org/gems/standardwebhooks
 
 star_gates                              Feature flags, gradual rollouts and circuit-protected execution for Ruby
@@ -6135,8 +6054,8 @@ state_machines-activemodel-observers    ActiveModel Observers integration for St
 state_machines-activerecord             State machines Active Record Integration
                                         |__ https://github.com/seuros/state_machines-activemodel
 
-state_machines-after_transition_commit  exposes state machine method to run code after a transition is committed to
-                                        |   the database
+state_machines-after_transition_commit  exposes state machine method to run code after a transition is committed to the
+                                        |   database
                                         |__ https://github.com/hoverinc/state_machines-after_transition_commit
 
 state_machines-audit_trail              Log transitions on a state_machines to support auditing and business process
@@ -6209,8 +6128,7 @@ store_model                             Gem for working with JSON-backed attribu
 streamio-ffmpeg                         Wraps ffmpeg to read metadata and transcodes videos.
                                         |__ http://github.com/streamio/streamio-ffmpeg
 
-streamlined                             HTML fragment & component rendering for Ruby using streamlined procs &
-                                        |   heredocs.
+streamlined                             HTML fragment & component rendering for Ruby using streamlined procs & heredocs.
                                         |__ https://codeberg.org/jaredwhite/streamlined
 
 strict_ivars                            Make Ruby raise a NameError if you read an undefined instance variable.
@@ -6246,15 +6164,17 @@ strong_migrations                       Catch unsafe migrations in development
 strscan                                 Provides lexical scanning operations on a String.
                                         |__ https://github.com/ruby/strscan
 
+structuredmerge-core                    Native StructuredMerge kernel
+                                        |__ https://github.com/structuredmerge/structuredmerge
+
 sublayer                                A model-agnostic Ruby GenerativeAI DSL and Framework
                                         |__ https://docs.sublayer.com
 
 sugar_refinery                          The Ruby Sugar Refinery is a collection of tiny refinements.
                                         |__ https://janlelis.github.io/sugar_refinery
 
-summary                                 This is a simple gem that generates introduction text from a long text, it
-                                        |   will always break the text at the end of the last word near to the limit you
-                                        |   informed as argument.
+summary                                 This is a simple gem that generates introduction text from a long text, it will always
+                                        |   break the text at the end of the last word near to the limit you informed as argument.
                                         |__ http://github.com/azisaka/summary
 
 super_diff                              A better way to view differences between complex data structures in RSpec.
@@ -6287,8 +6207,8 @@ swarm_sdk                               Lightweight multi-agent AI orchestration
 swd                                     SWD (Simple Web Discovery) Client Library
                                         |__ https://github.com/nov/swd
 
-sweet-moon                              Lua / Fennel from Ruby and vice versa. Support to LuaJIT, Lua 5.0, and 5.1.
-                                        |   Lua C API for Lua 5, 4, and 3. LuaRocks and fnx integration.
+sweet-moon                              Lua / Fennel from Ruby and vice versa. Support to LuaJIT, Lua 5.0, and 5.1. Lua C API
+                                        |   for Lua 5, 4, and 3. LuaRocks and fnx integration.
                                         |__ https://github.com/gbaptista/sweet-moon
 
 sxp                                     A pure-Ruby implementation of a universal S-expression parser.
@@ -6339,8 +6259,7 @@ tabreader                               tabreader - read in tabular datafiles in
 tabulo                                  Terminal table generator
                                         |__ https://github.com/matt-harvey/tabulo
 
-tailwind_merge                          Utility function to efficiently merge Tailwind CSS classes without style
-                                        |   conflicts.
+tailwind_merge                          Utility function to efficiently merge Tailwind CSS classes without style conflicts.
                                         |__ https://github.com/gjtorikian/tailwind_merge/tree/v1.5.6
 
 tailwindcss-rails                       Integrate Tailwind CSS with the asset pipeline in Rails.
@@ -6404,16 +6323,16 @@ termline                                Human-friendly terminal logs for the Les
 terrapin                                Run shell commands safely, even with user-supplied values
                                         |__ https://github.com/thoughtbot/terrapin
 
-test-cmd.rb                             test-cmd.rb is a Go-inspired, object-oriented interface for running commands
-                                        |   on UNIX-like systems, in the spirit of Go's `os/exec`. A command can be built
-                                        |   by chaining multiple method calls that impact different command attributes.
-                                        |   The environment the command executes with can be set, its standard input
-                                        |   stream can be written to, and the standard output and standard error streams
-                                        |   are captured so the parent process can read them.
+test-cmd.rb                             test-cmd.rb is a Go-inspired, object-oriented interface for running commands on
+                                        |   UNIX-like systems, in the spirit of Go's `os/exec`. A command can be built by chaining
+                                        |   multiple method calls that impact different command attributes. The environment the
+                                        |   command executes with can be set, its standard input stream can be written to, and the
+                                        |   standard output and standard error streams are captured so the parent process can read
+                                        |   them.
                                         |__ https://github.com/r-uby-dev/test-cmd.rb#readme
 
-test-kitchen                            Test Kitchen is an integration tool for developing and testing infrastructure
-                                        |   code and software on isolated target platforms.
+test-kitchen                            Test Kitchen is an integration tool for developing and testing infrastructure code and
+                                        |   software on isolated target platforms.
                                         |__ https://kitchen.ci/
 
 test-prof                               Ruby applications tests profiling tools
@@ -6455,9 +6374,9 @@ tilt                                    Generic interface to multiple Ruby templ
 time                                    Extends the Time class with methods for parsing and conversion.
                                         |__ https://github.com/ruby/time
 
-timecop                                 A gem providing "time travel" and "time freezing" capabilities, making it dead
-                                        |   simple to test time-dependent code. It provides a unified method to mock
-                                        |   Time.now, Date.today, and DateTime.now in a single call.
+timecop                                 A gem providing "time travel" and "time freezing" capabilities, making it dead simple
+                                        |   to test time-dependent code. It provides a unified method to mock Time.now,
+                                        |   Date.today, and DateTime.now in a single call.
                                         |__ https://github.com/travisjeffery/timecop
 
 timeliness                              Date/time parsing for the control freak.
@@ -6493,9 +6412,12 @@ to_llm                                  Extracts code from a Rails project to te
 tocer                                   A command line interface for generating Markdown table of contents.
                                         |__ https://alchemists.io/projects/tocer
 
-token-resolver                          "\U0001FA99 Configurable PEG-based token parser and resolver for structured
-                                        |   token detection and replacement in arbitrary text"
+token-resolver                          🪙 Configurable PEG-first token parser and resolver with optional compiled Regexp
+                                        |   scanner
                                         |__ https://github.com/kettle-dev/token-resolver
+
+tokenizers                              Fast state-of-the-art tokenizers for Ruby
+                                        |__ https://github.com/ankane/tokenizers-ruby
 
 toml                                    Parse your TOML.
                                         |__ http://github.com/jm/toml
@@ -6512,8 +6434,7 @@ tone                                    A customizable ANSI text terminal colori
 tool_forge                              Build AI tools for LLMs with a single DSL
                                         |__ https://github.com/afstanton/tool_forge
 
-toon-ruby                               Token-Oriented Object Notation – a token-efficient JSON alternative for LLM
-                                        |   prompts
+toon-ruby                               Token-Oriented Object Notation – a token-efficient JSON alternative for LLM prompts
                                         |__ https://github.com/andrepcg/toon-ruby
 
 top_secret                              Filter sensitive information from free text.
@@ -6555,7 +6476,7 @@ transitions                             State machine extracted from ActiveModel
 transproc                               Transform Ruby objects in functional style
                                         |__ http://solnic.github.io/transproc/
 
-tree_haver                              "\U0001F334 Structured Merge parser abstraction and process analysis for Ruby"
+tree_haver                              🌴 Structured Merge parser abstraction and process analysis for Ruby
                                         |__ https://github.com/structuredmerge/structuredmerge-ruby
 
 tree_sitter_language_pack               Pre-compiled tree-sitter grammars for 371 programming languages
@@ -6567,8 +6488,7 @@ treetop                                 A Ruby-based text parsing and interpreta
 trick_bag                               Miscellaneous general useful tools.
                                         |__ https://github.com/keithrbennett/trick_bag
 
-trollop                                 Trollop is a commandline option parser for Ruby that just gets out of your
-                                        |   way.
+trollop                                 Trollop is a commandline option parser for Ruby that just gets out of your way.
                                         |__ http://manageiq.github.io/optimist/
 
 truffle                                 A complete agent harness for Ruby.
@@ -6589,12 +6509,11 @@ tty-color                               Terminal color capabilities detection
 tty-color-cli                           A command-line tool for terminal color capabilities detection
                                         |__ https://ttytoolkit.org
 
-tty-command                             Execute shell commands with pretty output logging and capture their stdout,
-                                        |   stderr and exit status.
+tty-command                             Execute shell commands with pretty output logging and capture their stdout, stderr and
+                                        |   exit status.
                                         |__ https://ttytoolkit.org
 
-tty-config                              A highly customisable application configuration interface for building
-                                        |   terminal tools.
+tty-config                              A highly customisable application configuration interface for building terminal tools.
                                         |__ https://ttytoolkit.org
 
 tty-cursor                              Terminal cursor positioning, visibility and text manipulation.
@@ -6639,8 +6558,7 @@ tty-progressbar                         A flexible and extensible progress bar f
 tty-prompt                              A beautiful and powerful interactive command line prompt.
                                         |__ https://ttytoolkit.org
 
-tty-reader                              A set of methods for processing keyboard input in character, line and
-                                        |   multiline modes.
+tty-reader                              A set of methods for processing keyboard input in character, line and multiline modes.
                                         |__ https://ttytoolkit.org
 
 tty-screen                              Terminal screen size detection.
@@ -6658,30 +6576,27 @@ tty-tree                                Print directory or structured data in a 
 tty-which                               Platform independent implementation of Unix which command.
                                         |__ https://ttytoolkit.org
 
-turbo-rails                             The speed of a single-page web application without having to write any
-                                        |   JavaScript.
+turbo-rails                             The speed of a single-page web application without having to write any JavaScript.
                                         |__ https://github.com/hotwired/turbo-rails
 
 turbo_power                             Power-pack for Turbo Streams
                                         |__ https://github.com/marcoroth/turbo_power-rails
 
-twilio-ruby                             The official library for communicating with the Twilio REST API, building
-                                        |   TwiML, and generating Twilio JWT Capability Tokens
+twilio-ruby                             The official library for communicating with the Twilio REST API, building TwiML, and
+                                        |   generating Twilio JWT Capability Tokens
                                         |__ https://github.com/twilio/twilio-ruby
 
 twitter-text                            Twitter text handling library
                                         |__ http://twitter.com
 
-type_toolkit                            A minimal runtime library for implementing abstract classes, interfaces, and
-                                        |   more.
+type_toolkit                            A minimal runtime library for implementing abstract classes, interfaces, and more.
                                         |__ https://github.com/Shopify/type_kit
 
-typed_bus                               Async pub/sub message bus with typed channels, ACK-based delivery, and dead
-                                        |   letter queues
+typed_bus                               Async pub/sub message bus with typed channels, ACK-based delivery, and dead letter
+                                        |   queues
                                         |__ https://github.com/MadBomber/typed_bus
 
-typeprof                                TypeProf is a type analysis tool for Ruby code based on abstract
-                                        |   interpretation
+typeprof                                TypeProf is a type analysis tool for Ruby code based on abstract interpretation
                                         |__ https://github.com/ruby/typeprof
 
 typhoeus                                Parallel HTTP library on top of libcurl multi.
@@ -6738,8 +6653,8 @@ unicode_utils                           additional Unicode aware functions for R
 unicorn                                 Rack HTTP server for fast clients and Unix
                                         |__ https://yhbt.net/unicorn/
 
-uniform_notifier                        uniform notifier for rails logger, customized logger, javascript alert,
-                                        |   javascript console and xmpp
+uniform_notifier                        uniform notifier for rails logger, customized logger, javascript alert, javascript
+                                        |   console and xmpp
                                         |__ http://rubygems.org/gems/uniform_notifier
 
 universalid                             Fast, recursive, optimized, URL-Safe serialization for any Ruby object
@@ -6748,7 +6663,7 @@ universalid                             Fast, recursive, optimized, URL-Safe ser
 unparser                                Generate equivalent source for parser gem AST nodes
                                         |__ http://github.com/mbj/unparser
 
-unpoly-rails                            Rails bindings for Unpoly, the unobtrusive JavaScript framework
+unpoly-rails                            Rails bindings for Unpoly. Unpoly lets you build a complete frontend in HTML.
                                         |__ https://unpoly.com
 
 unread                                  Manages read/unread status of ActiveRecord objects
@@ -6769,8 +6684,7 @@ useragent                               HTTP User Agent parser
 uuid7                                   UUID v7 generator
                                         |__ https://github.com/sprql/uuid7-ruby
 
-valid_email2                            ActiveModel validation for email. Including MX lookup and disposable email
-                                        |   deny list
+valid_email2                            ActiveModel validation for email. Including MX lookup and disposable email deny list
                                         |__ https://github.com/micke/valid_email2
 
 validate_url                            Library for validating urls in Rails.
@@ -6782,15 +6696,15 @@ validates_timeliness                    Date and time validation plugin for Rail
 vault                                   Vault is a Ruby API client for interacting with a Vault server.
                                         |__ https://github.com/hashicorp/vault-ruby
 
-vcr                                     Record your test suite's HTTP interactions and replay them during future test
-                                        |   runs for fast, deterministic, accurate tests.
+vcr                                     Record your test suite's HTTP interactions and replay them during future test runs for
+                                        |   fast, deterministic, accurate tests.
                                         |__ https://benoittgt.github.io/vcr
 
 vega                                    Interactive charts for Ruby, powered by Vega and Vega-Lite
                                         |__ https://github.com/ankane/vega-ruby
 
-vegas                                   Vegas aims to solve the simple problem of creating executable versions of
-                                        |   Sinatra/Rack apps.
+vegas                                   Vegas aims to solve the simple problem of creating executable versions of Sinatra/Rack
+                                        |   apps.
                                         |__ http://code.quirkey.com/vegas
 
 vernier                                 A next generation CRuby profiler
@@ -6808,12 +6722,12 @@ vessel                                  High-level web crawling framework
 vial                                    Vial: Fixtures, Reinvented
                                         |__ https://github.com/seuros/vial
 
-view_bind                               Render Rails partials by calling their compiled method, skipping the per-call
-                                        |   render machinery.
+view_bind                               Render Rails partials by calling their compiled method, skipping the per-call render
+                                        |   machinery.
                                         |__ https://github.com/igorkasyanchuk/view_bind
 
-view_component                          A framework for building reusable, testable & encapsulated view components in
-                                        |   Ruby on Rails.
+view_component                          A framework for building reusable, testable & encapsulated view components in Ruby on
+                                        |   Rails.
                                         |__ https://viewcomponent.org
 
 view_component-contrib                  A collection of extensions and developer tools for ViewComponent
@@ -6865,8 +6779,8 @@ web-console                             A debugging tool for your Ruby on Rails 
 web-push                                Web Push library for Ruby (RFC8030)
                                         |__ https://github.com/pushpad/web-push
 
-webclient                               webclient gem - yet (another) universal network client interface for world
-                                        |   wide web (www) requests via HTTP
+webclient                               webclient gem - yet (another) universal network client interface for world wide web
+                                        |   (www) requests via HTTP
                                         |__ https://github.com/rubycocos/webclient
 
 webdrivers                              Easy download and use of browser drivers.
@@ -6941,8 +6855,7 @@ wisper                                  A micro library providing objects with P
 with_advisory_lock                      Advisory locking for ActiveRecord
                                         |__ https://github.com/ClosureTree/with_advisory_lock
 
-with_model                              Dynamically build an Active Record model for RSpec, Minitest, and Test::Unit
-                                        |   tests
+with_model                              Dynamically build an Active Record model for RSpec, Minitest, and Test::Unit tests
                                         |__ https://github.com/Casecommons/with_model
 
 with_progress                           progressbar for enumerables
@@ -6967,8 +6880,8 @@ workbush                                Manage git worktrees with automatic file
 worldmonitor                            Official Ruby SDK for the World Monitor global-intelligence API
                                         |__ https://worldmonitor.app
 
-wp2txt                                  A command-line toolkit to extract text content and category data from
-                                        |   Wikipedia dump files
+wp2txt                                  A command-line toolkit to extract text content and category data from Wikipedia dump
+                                        |   files
                                         |__ https://github.com/yohasebe/wp2txt
 
 writers_room                            A Ruby gem for managing a writers' room
@@ -6986,16 +6899,15 @@ x                                       A Ruby interface to the X API.
 x-core                                  The HTTP layer of the X gem: authentication, requests, and errors.
                                         |__ https://sferik.github.io/x-ruby
 
-x-resources                             'The object layer of the X gem: users, posts, lists, direct messages, and
-                                        |   cursors.'
+x-resources                             'The object layer of the X gem: users, posts, lists, direct messages, and cursors.'
                                         |__ https://sferik.github.io/x-ruby
 
 x-streams                               'Streaming for the X gem: the sample and filtered streams, reconnected as X
                                         |   recommends, and the rules of the filtered stream.'
                                         |__ https://sferik.github.io/x-ruby
 
-x-uploads                               'Uploads for the X gem: images, GIFs, videos, and subtitles, and profile
-                                        |   images and banners.'
+x-uploads                               'Uploads for the X gem: images, GIFs, videos, and subtitles, and profile images and
+                                        |   banners.'
                                         |__ https://sferik.github.io/x-ruby
 
 xchan.rb                                An easy to use InterProcess Communication (IPC) library
@@ -7007,8 +6919,7 @@ xdg                                     A XDG Base Directory Specification imple
 xml-simple                              A simple API for XML processing.
                                         |__ https://github.com/maik/xml-simple
 
-xmlrpc                                  XMLRPC is a lightweight protocol that enables remote procedure calls over
-                                        |   HTTP.
+xmlrpc                                  XMLRPC is a lightweight protocol that enables remote procedure calls over HTTP.
                                         |__ https://github.com/ruby/xmlrpc
 
 xmpp4r                                  XMPP/Jabber library for ruby

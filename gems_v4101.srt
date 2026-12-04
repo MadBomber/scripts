@@ -223,6 +223,7 @@ bindata
 bindex
 binding_of_caller
 binding.repl
+bio
 blazer
 blazer-ai
 blueprinter
@@ -879,6 +880,7 @@ json_schema
 json_schemer
 json_skooma
 json-canonicalization
+json-generic_object
 json-jwt
 json-repair
 json-schema
@@ -1982,6 +1984,7 @@ stripe
 stroma
 strong_migrations
 strscan
+structuredmerge-core
 sublayer
 sugar_refinery
 summary
@@ -2061,6 +2064,7 @@ to_bool
 to_llm
 tocer
 token-resolver
+tokenizers
 toml
 toml-rb
 tomlrb
