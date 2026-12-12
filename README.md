@@ -9,7 +9,6 @@ What the file is/does should be understood from its name; but, not always.  I wi
 | File Name                               | Description |
 |-----------------------------------------|-------------|
 | _old_stuff_and_1offs                    | Archive directory for old and one-off scripts |
-| 147.rb                                  | Toggle a color scheme on iTerm2 tabs 1, 4 and 7 |
 | acronym_extractor.rb                    | Extract acronyms from text |
 | acronym_finder.rb                       | Find and expand acronyms |
 | acronym_simple.rb                       | Simple acronym generator |
