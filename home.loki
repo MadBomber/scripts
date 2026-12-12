@@ -1,4 +1,4 @@
-# ~/.loki
+# ~/.loki -=> ~/scripts/home.loki
 # Top-level tasks
 
 HOME = Pathname.new ENV['HOME']
