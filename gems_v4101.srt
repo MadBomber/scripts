@@ -169,6 +169,7 @@ audition
 auth-sanitizer
 auto_decorator
 auto_html
+autoprefixer-rails
 autotuner
 avo
 avo-heroicons
@@ -195,6 +196,8 @@ aws-sigv4
 axe-core-api
 axe-core-rspec
 axiom-types
+babel-source
+babel-transpiler
 babosa
 backport
 backports
@@ -428,6 +431,7 @@ database_validations
 datadog
 datadog-ruby_core_source
 date
+db_text_search
 ddmetrics
 ddplugin
 dead_end
@@ -663,6 +667,7 @@ forwardable-extended
 freyia
 friendly_id
 front_matter_parser
+frontrun
 fspath
 fugit
 fuubar
@@ -692,6 +697,7 @@ gio2
 girb
 girb-ruby_llm
 git
+git-hooks-ext-rb
 git-lint
 github-markup
 github-pages-health-check
@@ -782,6 +788,7 @@ hotwire_club-mcp
 hotwire-livereload
 hotwire-spark
 htm
+htm-cli
 html-pipeline
 html2md_mcp_client
 htmlbeautifier
@@ -1486,6 +1493,7 @@ rails_best_practices
 rails_charts
 rails_console_pro
 rails_failover
+rails_gravatar
 rails_live_reload
 rails_multisite
 rails_performance
@@ -1924,6 +1932,7 @@ spreadsheet
 spreadsheet_architect
 spring
 sprockets
+sprockets-es6
 sprockets-helpers
 sprockets-rails
 sqa-bi
@@ -2012,6 +2021,7 @@ sys-uname
 syslog
 t-ruby
 ta_lib_ffi
+table_print
 table_tennis
 tabreader
 tabulo
@@ -2046,11 +2056,13 @@ therubyrhino
 therubyrhino_jar
 thor
 thread_safe
+thredded
 throttle_machines
 thruster
 tiktoken_ruby
 tilt
 time
+timeago_js
 timecop
 timeliness
 timeout
