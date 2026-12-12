@@ -1,0 +1,75 @@
+# simple_flow_pattern.loki -- a simple_flow DAG inside an asgard task
+#
+# asgard's depends_on orders whole tasks. simple_flow runs a dependency
+# graph of steps *inside one task*, with data flowing between them
+# (result.context), fan-out/fan-in, and a halt that carries per-step errors.
+#
+#   asgard fan_out      # a and b run in parallel, c merges their output; exit 0
+#   asgard halting      # b fails, the pipeline halts with b's error; exit 1
+#
+# Use it from a project's .loki with:  import "~/simple_flow_pattern.loki"
+#
+# Two rules, both learned the hard way:
+#   - Never call `sh` inside a step. sh signals failure with exit, and inside
+#     a step thread (or async fiber) that SystemExit ends the whole asgard
+#     process: no Result comes back, sibling steps are cut off, nothing can
+#     react. Capture the command's output instead and translate its exit
+#     status into with_error + halt (see `capture` below). A prompt DAG needs
+#     the captured output anyway, to feed the next step.
+#   - Build each step as a lambda in the task body, then register it.
+#     Pipeline.new instance_evals its block, so inside the block self is the
+#     pipeline and the task's helpers are out of reach; a lambda made in the
+#     task body keeps the task as self.
+# Also: Thor reserves `run`, so a helper cannot have that name.
+#
+# concurrency: :threads is the executor this pattern was tested on with
+# subprocess steps. With the async gem installed, :auto picks fibers instead.
+
+require "simple_flow"
+
+class Tasks
+  desc "Two steps in parallel, a third merges their output"
+  def fan_out
+    a = ->(r) { capture(r, :a, "echo alpha; sleep 1") }
+    b = ->(r) { capture(r, :b, "echo beta") }
+    c = ->(r) { capture(r, :c, "echo merged: #{r.context[:a].strip} + #{r.context[:b].strip}") }
+
+    result = run_pipeline(a, b, c)
+    puts result.context[:c]
+  end
+
+  desc "Same graph, but step b fails and halts the pipeline"
+  def halting
+    a = ->(r) { capture(r, :a, "echo alpha; sleep 1") }
+    b = ->(r) { capture(r, :b, "echo beta; false") }
+    c = ->(r) { capture(r, :c, "echo never runs") }
+
+    run_pipeline(a, b, c)
+  end
+
+  private
+
+  # a and b run in parallel; c runs after both. Returns the final Result, or
+  # raises Thor::Error (asgard exits 1) when a step halted the pipeline.
+  def run_pipeline(a, b, c)
+    pipeline = SimpleFlow::Pipeline.new(concurrency: :threads) do
+      step :a, a, depends_on: :none
+      step :b, b, depends_on: :none
+      step :c, c, depends_on: [:a, :b]
+    end
+
+    result = pipeline.call_parallel(SimpleFlow::Result.new(nil))
+    raise Thor::Error, "pipeline halted: #{result.errors}" unless result.continue?
+
+    result
+  end
+
+  # Runs +command+, keeps its output in the result context under +name+,
+  # and halts the pipeline with an error when it fails.
+  def capture(result, name, command)
+    out = IO.popen(command, err: %i[child out], &:read)
+    return result.with_context(name, out) if $?.success?
+
+    result.with_error(name, "exit #{$?.exitstatus}: #{out.strip}").halt
+  end
+end

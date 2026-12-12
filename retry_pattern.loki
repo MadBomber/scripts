@@ -1,0 +1,33 @@
+# retry_pattern.loki -- an asgard task that retries itself
+#
+# `sh` (and `shebang`) end a failing script with exit(status), which Ruby
+# raises as SystemExit. Rescue it and `retry` to run the attempt again.
+#
+#   asgard flaky              # fails twice, succeeds on attempt 3
+#   NEED=99 asgard flaky      # never succeeds: gives up after 5, exit 1
+#
+# Use it from a project's .loki with:  import "~/retry_pattern.loki"
+#
+# Notes
+#   - Keep the counter outside `begin`; `retry` re-runs only the begin block.
+#   - A bare `raise` re-raises the SystemExit, so asgard exits with the
+#     failing script's status.
+#   - Statuses above 128 mean a signal (130 = Ctrl-C); don't retry those.
+#   - Use $stderr.puts, not warn: warn prints nothing under asgard.
+#   - Put any repair step (e.g. sh "lms server start") just before `retry`.
+
+class Tasks
+  desc "Fails until the third attempt, retrying itself"
+  def flaky
+    attempt = 0
+    begin
+      attempt += 1
+      sh "echo attempt #{attempt}; test #{attempt} -ge ${NEED:-3}", silent: true
+    rescue SystemExit => e          # sh calls exit(status) when the script fails
+      raise if e.status > 128       # interrupted by a signal: stop, don't retry
+      raise if attempt >= 5         # give up: asgard exits with the script's status
+      $stderr.puts "attempt #{attempt} failed (exit #{e.status}); retrying"
+      retry                         # re-runs the begin block; attempt keeps counting
+    end
+  end
+end

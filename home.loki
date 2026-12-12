@@ -1,0 +1,135 @@
+# ~/.loki
+# Top-level tasks
+
+HOME = Pathname.new ENV['HOME']
+USER = HOME.to_s.split('/').last
+RR   = ENV['RR']
+
+import 'confirm.loki'
+import 'do.loki'
+
+class Tasks
+  header "$HOME/.loki"
+  footer "$HOME/.loki"
+
+    desc "Update the working environment"
+    depends_on :brewski, :dbski, :gemski, :nodeski
+    def update
+      print "\nUpdate Completed\n\n"
+    end
+
+    desc "Restart the Redis and PostgreSQL LaunchAgents so they run upgraded binaries"
+    def dbski
+      db("restart")
+    end
+
+    LOGROTATE_BIN    = "/opt/homebrew/sbin/logrotate"
+    LOGROTATE_CONFIG = File.join(Dir.home, ".config", "logrotate", "services.conf")
+    LOGROTATE_STATE  = File.join(Dir.home, ".local", "state", "logrotate.status")
+
+    # Not a Thor command, so it can be tested on its own:
+    #   Tasks.logrotate_command #=> ["/opt/homebrew/sbin/logrotate", "-s", ".../logrotate.status", ".../services.conf"]
+    def self.logrotate_command(bin: LOGROTATE_BIN, state: LOGROTATE_STATE, config: LOGROTATE_CONFIG)
+      [bin, "-s", state, config]
+    end
+
+    desc "Rotate the Redis, PostgreSQL and tab_marker logs daily, keeping one week (~/.config/logrotate/services.conf)"
+    def logski
+      ok = system(*self.class.logrotate_command)
+      say(ok ? "logski: logs rotated as needed (#{Time.now.strftime('%F %T')})" : "logski: logrotate failed")
+      ok ? nil : :fail
+    end
+
+    schedule :logski, at: "03:00"
+
+    DB_AGENTS  = { "redis" => "local.redis", "postgres" => "local.postgresql18" }.freeze
+    DB_ACTIONS = %w[start stop restart status].freeze
+    DB_USAGE   = <<~USAGE
+      Usage: asgard db ACTION [SERVICE]
+        ACTION   start | stop | restart | status
+        SERVICE  redis | postgres | all (default: all)
+      Examples:
+        asgard db status
+        asgard db stop redis
+        asgard db start
+    USAGE
+
+    # Not Thor commands (class methods), so each can be tested on its own:
+    #   Tasks.db_labels("redis") #=> ["local.redis"]
+    #   Tasks.db_labels("all")   #=> ["local.redis", "local.postgresql18"]
+    #   Tasks.db_labels("mysql") #=> nil
+    def self.db_labels(service)
+      return DB_AGENTS.values if service.nil? || service == "all"
+      label = DB_AGENTS[service]
+      label && [label]
+    end
+
+    #   Tasks.db_launchctl("stop", "local.redis", 501)
+    #   #=> ["launchctl", "bootout", "gui/501/local.redis"]
+    def self.db_launchctl(action, label, uid)
+      plist = File.join(Dir.home, "Library", "LaunchAgents", "#{label}.plist")
+      case action
+      when "start"   then ["launchctl", "bootstrap", "gui/#{uid}", plist]
+      when "stop"    then ["launchctl", "bootout", "gui/#{uid}/#{label}"]
+      when "restart" then ["launchctl", "kickstart", "-k", "gui/#{uid}/#{label}"]
+      end
+    end
+
+    # Parses `launchctl list` output into { "local.redis" => 1234 or nil }.
+    def self.db_pids(listing, labels)
+      rows = listing.each_line.map(&:split).to_h { |pid, _status, label| [label, pid] }
+      labels.to_h { |label| [label, rows.key?(label) && rows[label] != "-" ? rows[label].to_i : nil] }
+    end
+
+    def self.db_status_lines(pids)
+      pids.map { |label, pid| format("%-20s %s", label, pid ? "running (pid #{pid})" : "stopped") }
+    end
+
+    desc "db ACTION [SERVICE]", "Start, stop, restart or show the Redis/PostgreSQL background services"
+    def db(action = nil, service = "all")
+      labels = self.class.db_labels(service)
+      return say(DB_USAGE) unless DB_ACTIONS.include?(action) && labels
+
+      if action == "status"
+        pids = self.class.db_pids(`launchctl list`, labels)
+        return say(self.class.db_status_lines(pids).join("\n"))
+      end
+
+      system("redis-cli", "SAVE", out: File::NULL, err: File::NULL) if action != "start" && labels.include?(DB_AGENTS["redis"])
+      labels.each do |label|
+        ok = system(*self.class.db_launchctl(action, label, Process.uid), err: File::NULL)
+        say(ok ? "#{action}: #{label}" : "#{action}: #{label} failed (already #{action == 'start' ? 'running' : 'stopped'}?)")
+      end
+    end
+
+    desc "Update the brew install libraries and applications"
+    def brewski
+      sh <<~SHELL
+        source "$HOME/.bashrc_pathmunge"
+        source "$HOME/.bashrc_functions"
+        source "$HOME/.bashrc__homebrew"
+        brewski
+      SHELL
+    end
+
+    desc "Update all install Ruby gems"
+    def gemski
+      sh <<~SHELL
+        gem update --system
+        gem update
+        gem clean
+        gem install ruby-libgd -- --with-gd-dir=/opt/homebrew
+        gem install libgd-gis -- --with-gd-dir=/opt/homebrew
+      SHELL
+    end
+
+    desc "Update the NodeJS environment"
+    def nodeski
+      sh <<~SHELL
+        source "$HOME/.bashrc_pathmunge"
+        source "$HOME/.bashrc_functions"
+        source "$HOME/.bashrc__nodejs"
+        nodeski
+      SHELL
+    end
+end
