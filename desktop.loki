@@ -1,0 +1,319 @@
+# frozen_string_literal: true
+# ~/scripts/desktop.loki — imported by ~/.loki (~/scripts/home.loki)
+#
+# Back up, restore, tidy, hide or show the macOS desktop icons.
+#   asgard desktop                  # usage
+#   asgard desktop backup           # snapshot to ~/scripts/desktop/desktop_YYYYMMDDHHMMSS
+#   asgard desktop restore [SNAP]   # newest snapshot by default
+#   asgard desktop tidy             # backup, then snap icons to the grid
+#   asgard desktop hide | show      # toggle desktop icons (restarts Finder)
+#   asgard desktop diff [A] [B]     # explain what changed between two snapshots
+
+require "fileutils"
+require "set"
+
+class Tasks
+    DESKTOP_DIR = File.join(Dir.home, "scripts", "desktop")
+
+    # Prints one "x<TAB>y<TAB>name" line per desktop icon.
+    DESKTOP_READ_SCRIPT = <<~APPLESCRIPT
+      tell application "Finder"
+        set names to name of every item of desktop
+        set spots to desktop position of every item of desktop
+      end tell
+      set out to ""
+      repeat with k from 1 to count of names
+        set p to item k of spots
+        set out to out & (item 1 of p) & tab & (item 2 of p) & tab & (item k of names) & linefeed
+      end repeat
+      return out
+    APPLESCRIPT
+
+    # Takes argv triples (name, x, y); skips icons no longer on the desktop.
+    DESKTOP_WRITE_SCRIPT = <<~APPLESCRIPT
+      on run argv
+        set moved to 0
+        tell application "Finder"
+          repeat with k from 1 to (count of argv) by 3
+            set n to item k of argv
+            if exists item n of desktop then
+              set desktop position of item n of desktop to {(item (k + 1) of argv) as integer, (item (k + 2) of argv) as integer}
+              set moved to moved + 1
+            end if
+          end repeat
+        end tell
+        return moved
+      end run
+    APPLESCRIPT
+
+    # Not Thor commands (class methods), so each can be tested on its own:
+    #   Tasks.desktop_snapshot_path("/d", Time.new(2026, 12, 12, 15, 4, 5))
+    #   #=> "/d/desktop_20261212150405"
+    def self.desktop_snapshot_path(dir, time = Time.now)
+      File.join(dir, "desktop_#{time.strftime('%Y%m%d%H%M%S')}")
+    end
+
+    #   Tasks.desktop_parse("2756\t102\tiTerm\n") #=> [["iTerm", 2756, 102]]
+    def self.desktop_parse(text)
+      text.each_line(chomp: true).filter_map do |line|
+        x, y, name = line.split("\t", 3)
+        [name, Integer(x), Integer(y)] if name && !name.empty?
+      end
+    end
+
+    #   Tasks.desktop_format([["iTerm", 2756, 102]]) #=> "2756\t102\tiTerm\n"
+    def self.desktop_format(icons)
+      icons.map { |name, x, y| "#{x}\t#{y}\t#{name}\n" }.join
+    end
+
+    # Every snapshot in dir, oldest first. The timestamp sorts lexically.
+    def self.desktop_snapshots(dir)
+      Dir.glob(File.join(dir, "desktop_" + "[0-9]" * 14)).sort
+    end
+
+    # Newest snapshot in dir, or nil.
+    def self.desktop_latest(dir)
+      desktop_snapshots(dir).last
+    end
+
+    # Which two snapshots `diff` compares, as [older, newer] names or paths:
+    # none given -> the last two; one -> it against the newest; two -> as given.
+    #   Tasks.desktop_diff_pair([], %w[a b c])       #=> ["b", "c"]
+    #   Tasks.desktop_diff_pair(["a"], %w[a b c])    #=> ["a", "c"]
+    #   Tasks.desktop_diff_pair(%w[x y], %w[a b c])  #=> ["x", "y"]
+    def self.desktop_diff_pair(args, snapshots)
+      case args.size
+      when 0 then snapshots.size >= 2 ? snapshots.last(2) : nil
+      when 1 then snapshots.empty? ? nil : [args[0], snapshots.last]
+      else args.first(2)
+      end
+    end
+
+    # Compares two icon lists. An icon that vanished and one that appeared at
+    # the very same spot is reported as a rename.
+    #   Tasks.desktop_diff([["a", 1, 1], ["b", 5, 5]], [["a", 2, 1], ["c", 5, 5]])
+    #   #=> { added: [], removed: [], renamed: [["b", "c", [5, 5]]],
+    #   #     moved: [["a", [1, 1], [2, 1]]], unchanged: 0 }
+    def self.desktop_diff(old_icons, new_icons)
+      before = old_icons.to_h { |name, x, y| [name, [x, y]] }
+      after  = new_icons.to_h { |name, x, y| [name, [x, y]] }
+      gone   = (before.keys - after.keys).sort
+      fresh  = (after.keys - before.keys).sort
+
+      renamed = gone.filter_map do |old_name|
+        new_name = fresh.find { |n| after[n] == before[old_name] }
+        next unless new_name
+
+        fresh.delete(new_name)
+        [old_name, new_name, before[old_name]]
+      end
+      gone -= renamed.map(&:first)
+
+      common = before.keys & after.keys
+      moved  = common.reject { |n| before[n] == after[n] }.sort.map { |n| [n, before[n], after[n]] }
+
+      { added:     fresh.map { |n| [n, after[n]] },
+        removed:   gone.map { |n| [n, before[n]] },
+        renamed:,
+        moved:,
+        unchanged: common.size - moved.size }
+    end
+
+    #   Tasks.desktop_spot_phrase([164, 102]) #=> "column 1, row 1"
+    def self.desktop_spot_phrase(spot, grid = DESKTOP_GRID)
+      col, row = desktop_cell(*spot, grid)
+      "column #{col + 1}, row #{row + 1}"
+    end
+
+    # How far an icon travelled, in grid spots. (The report lists icons that
+    # kept their grid spot separately, as "nudged".)
+    #   Tasks.desktop_move_phrase([164, 102], [452, 272])
+    #   #=> "2 columns right and 1 row down (column 1, row 1 -> column 3, row 2)"
+    def self.desktop_move_phrase(from, to, grid = DESKTOP_GRID)
+      fc, fr = desktop_cell(*from, grid)
+      tc, tr = desktop_cell(*to, grid)
+      dc, dr = tc - fc, tr - fr
+      steps  = []
+      steps << "#{dc.abs} column#{'s' unless dc.abs == 1} #{dc.positive? ? 'right' : 'left'}" unless dc.zero?
+      steps << "#{dr.abs} row#{'s' unless dr.abs == 1} #{dr.positive? ? 'down' : 'up'}" unless dr.zero?
+      return "nudged within #{desktop_spot_phrase(from, grid)} (#{from.join(',')} -> #{to.join(',')})" if steps.empty?
+
+      "#{steps.join(' and ')} (#{desktop_spot_phrase(from, grid)} -> #{desktop_spot_phrase(to, grid)})"
+    end
+
+    # Plain-English report of a desktop_diff result.
+    def self.desktop_diff_report(diff, old_label, new_label, old_count, new_count, grid = DESKTOP_GRID)
+      lines = ["desktop diff: #{old_label} -> #{new_label}",
+               "  #{old_count} icons before, #{new_count} after; #{diff[:unchanged]} unchanged"]
+      if diff.values_at(:added, :removed, :renamed, :moved).all?(&:empty?)
+        return (lines << "  No differences: every icon is in the same place.").join("\n") + "\n"
+      end
+
+      section = lambda do |title, rows|
+        next if rows.empty?
+
+        lines << "" << "  #{title} (#{rows.size}):"
+        width = rows.map { |r| r.first.size }.max
+        rows.each { |label, text| lines << "    #{label.ljust(width)}  #{text}" }
+      end
+
+      section.("Added",   diff[:added].map   { |n, spot| [n, "at #{desktop_spot_phrase(spot, grid)}"] })
+      section.("Removed", diff[:removed].map { |n, spot| [n, "was at #{desktop_spot_phrase(spot, grid)}"] })
+      section.("Renamed", diff[:renamed].map { |o, n, spot| [o, "-> #{n} (at #{desktop_spot_phrase(spot, grid)})"] })
+      nudged, moved = diff[:moved].partition { |_, from, to| desktop_cell(*from, grid) == desktop_cell(*to, grid) }
+      section.("Moved",   moved.map { |n, from, to| [n, desktop_move_phrase(from, to, grid)] })
+      unless nudged.empty?
+        lines << "" << "  Nudged (#{nudged.size}): shifted a few pixels but kept their grid spot (a tidy does this):"
+        lines << "    #{nudged.map(&:first).join(', ')}"
+      end
+      lines.join("\n") + "\n"
+    end
+
+    #   Tasks.desktop_write_argv([["iTerm", 2756, 102]]) #=> ["iTerm", "2756", "102"]
+    def self.desktop_write_argv(icons)
+      icons.flat_map { |name, x, y| [name, x.to_s, y.to_s] }
+    end
+
+    # Finder's desktop grid (top-left icon spot and the spacing between spots),
+    # measured from the layout on 2026-12-12.
+    DESKTOP_GRID = { x0: 164, y0: 102, dx: 144, dy: 170 }.freeze
+
+    #   Tasks.desktop_cell(2758, 101) #=> [18, 0]
+    def self.desktop_cell(x, y, grid = DESKTOP_GRID)
+      [[((x - grid[:x0]).to_f / grid[:dx]).round, 0].max,
+       [((y - grid[:y0]).to_f / grid[:dy]).round, 0].max]
+    end
+
+    # Nearest free cell to [col, row], searching outward ring by ring.
+    #   Tasks.desktop_free_cell([0, 0], Set[[0, 0]]) #=> [1, 0]
+    def self.desktop_free_cell(cell, taken)
+      return cell unless taken.include?(cell)
+
+      col, row = cell
+      (1..).each do |r|
+        ring = (-r..r).to_a.product((-r..r).to_a)
+                      .select { |dc, dr| [dc.abs, dr.abs].max == r }
+                      .map { |dc, dr| [col + dc, row + dr] }
+                      .reject { |c, rw| c.negative? || rw.negative? || taken.include?([c, rw]) }
+        return ring.min_by { |c, rw| [(c - col)**2 + (rw - row)**2, rw, c] } unless ring.empty?
+      end
+    end
+
+    # Snaps every icon onto the grid; icons closest to a spot claim it first,
+    # and a collision goes to the nearest free spot.
+    #   Tasks.desktop_tidy([["iTerm", 2758, 101]]) #=> [["iTerm", 2756, 102]]
+    def self.desktop_tidy(icons, grid = DESKTOP_GRID)
+      taken = Set.new
+      icons.sort_by { |_, x, y|
+        col, row = desktop_cell(x, y, grid)
+        (x - grid[:x0] - col * grid[:dx])**2 + (y - grid[:y0] - row * grid[:dy])**2
+      }.map { |name, x, y|
+        cell = desktop_free_cell(desktop_cell(x, y, grid), taken)
+        taken << cell
+        [name, grid[:x0] + cell[0] * grid[:dx], grid[:y0] + cell[1] * grid[:dy]]
+      }
+    end
+
+    #   Tasks.desktop_visibility_command(false)
+    #   #=> ["defaults", "write", "com.apple.finder", "CreateDesktop", "-bool", "false"]
+    def self.desktop_visibility_command(visible)
+      ["defaults", "write", "com.apple.finder", "CreateDesktop", "-bool", visible.to_s]
+    end
+
+    DESKTOP_ACTIONS = %w[backup restore tidy hide show diff].freeze
+    DESKTOP_USAGE   = <<~USAGE
+      Usage: asgard desktop ACTION [SNAPSHOT [SNAPSHOT]]
+        backup             save icon positions to ~/scripts/desktop/desktop_YYYYMMDDHHMMSS
+        restore [SNAPSHOT] put icons back from SNAPSHOT (default: the newest one)
+        tidy               back up, then line every icon up on the grid near where it sits
+        hide               hide all desktop icons (restarts Finder)
+        show               show the desktop icons again (restarts Finder)
+        diff [A] [B]       explain what changed from snapshot A to snapshot B
+                           (no args: the last two; one arg: A against the newest)
+      Examples:
+        asgard desktop backup
+        asgard desktop tidy
+        asgard desktop restore
+        asgard desktop restore desktop_20261212151357
+        asgard desktop diff
+        asgard desktop diff desktop_20261212151357
+    USAGE
+
+    desc "desktop ACTION [SNAPSHOT [SNAPSHOT]]", "Back up, restore, diff, tidy, hide or show the desktop icons (~/scripts/desktop)"
+    def desktop(action = nil, *snapshots)
+      case action
+      when "backup"  then desktop_backup
+      when "restore" then desktop_restore(snapshots.first)
+      when "diff"    then desktop_diff(snapshots)
+      when "tidy"    then desktop_tidy
+      when "hide"    then desktop_visibility(false)
+      when "show"    then desktop_visibility(true)
+      else say(DESKTOP_USAGE)
+      end
+    end
+
+    private
+
+    def desktop_read_icons
+      listing = IO.popen(["osascript", "-e", DESKTOP_READ_SCRIPT], &:read)
+      $?.success? ? self.class.desktop_parse(listing) : nil
+    end
+
+    def desktop_place(icons)
+      moved = IO.popen(["osascript", "-e", DESKTOP_WRITE_SCRIPT, *self.class.desktop_write_argv(icons)], &:read).strip
+      $?.success? ? moved : nil
+    end
+
+    def desktop_tidy
+      return :fail if desktop_backup == :fail
+
+      icons  = desktop_read_icons
+      tidied = self.class.desktop_tidy(icons)
+      shifted = (tidied - icons).size
+      return say("desktop tidy: already tidy") if shifted.zero?
+
+      return say("desktop tidy: Finder refused the move") || :fail unless desktop_place(tidied)
+
+      say("desktop tidy: #{shifted} of #{icons.size} icons lined up (undo with: asgard desktop restore)")
+    end
+
+    def desktop_visibility(visible)
+      ok = system(*self.class.desktop_visibility_command(visible)) && system("killall", "Finder")
+      say(ok ? "desktop: icons #{visible ? 'shown' : 'hidden'}" : "desktop: could not change Finder's CreateDesktop setting")
+      ok ? nil : :fail
+    end
+
+    def desktop_backup
+      icons = desktop_read_icons
+      return say("desktop backup: could not read the desktop from Finder") || :fail unless icons
+
+      FileUtils.mkdir_p(DESKTOP_DIR)
+      path = self.class.desktop_snapshot_path(DESKTOP_DIR)
+      File.write(path, self.class.desktop_format(icons))
+      say("desktop backup: #{icons.size} icons saved to #{path}")
+    end
+
+    def desktop_diff(snapshots)
+      pair = self.class.desktop_diff_pair(snapshots, self.class.desktop_snapshots(DESKTOP_DIR))
+      return say("desktop diff: need at least #{snapshots.empty? ? 'two snapshots' : 'one snapshot'} in #{DESKTOP_DIR}") || :fail unless pair
+
+      paths   = pair.map { |s| File.expand_path(s, DESKTOP_DIR) }
+      missing = paths.reject { |p| File.file?(p) }
+      return say("desktop diff: no snapshot at #{missing.join(', ')}\n\n#{DESKTOP_USAGE}") || :fail unless missing.empty?
+
+      old_icons, new_icons = paths.map { |p| self.class.desktop_parse(File.read(p)) }
+      diff = self.class.desktop_diff(old_icons, new_icons)
+      say(self.class.desktop_diff_report(diff, *paths.map { |p| File.basename(p) }, old_icons.size, new_icons.size))
+    end
+
+    def desktop_restore(snapshot)
+      path = snapshot ? File.expand_path(snapshot, DESKTOP_DIR) : self.class.desktop_latest(DESKTOP_DIR)
+      return say("desktop restore: no snapshot found#{" at #{path}" if path}\n\n#{DESKTOP_USAGE}") || :fail unless path && File.file?(path)
+
+      icons = self.class.desktop_parse(File.read(path))
+      moved = desktop_place(icons)
+      return say("desktop restore: Finder refused the move") || :fail unless moved
+
+      say("desktop restore: #{moved} of #{icons.size} icons placed from #{File.basename(path)}")
+    end
+end

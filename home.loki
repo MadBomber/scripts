@@ -7,6 +7,7 @@ RR   = ENV['RR']
 
 import 'confirm.loki'
 import 'do.loki'
+import 'desktop.loki'
 
 class Tasks
   header "$HOME/.loki"
