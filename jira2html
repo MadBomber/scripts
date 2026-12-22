@@ -1,0 +1,70 @@
+#!/usr/bin/env ruby
+# frozen_string_literal: true
+#
+# jira2html — convert saved Jira issue JSON files into HTML pages.
+#
+# Usage:
+#   jira2html [options] PATH [PATH ...]
+#
+# Options:
+#   -d, --debug    print debugging output (via debug_me)
+#   -v, --verbose  report each file as it is converted and a final summary
+#   -h, --help     show this help (--ehlp is accepted as an alias)
+#
+# The HTML counterpart of jira2md, taking the same arguments. Each FOO.json is
+# rendered to FOO.html in the same directory: the ticket's title, a table of its
+# details, and its description converted by adf2html.rb.
+#
+# Environment:
+#   JIRA_SITE  fallback site URL for ticket links when the JSON has no "self"
+#              URL (default: https://ds-connect.atlassian.net)
+
+load File.join(File.dirname(File.realpath(__FILE__)), "jira2md")
+require_relative File.join(File.dirname(File.realpath(__FILE__)), "adf2html")
+
+# Renders one Jira issue to a complete HTML page.
+class HtmlRenderer < MarkdownRenderer
+  def render
+    Adf2Html.page(<<~HTML.chomp, title:)
+      <h1>#{h(title)}</h1>
+      #{metadata_table}
+      <h2>Description</h2>
+      #{description_html}
+    HTML
+  end
+
+  def title = [key, fields["summary"]].compact.join(" — ")
+
+  def metadata_table
+    rows = metadata.map do |label, value|
+      cell = label == "Ticket" ? converter.link(ticket_url, h(value)) : h(value)
+      "<tr><th>#{h(label)}</th><td>#{cell}</td></tr>"
+    end
+    "<table>\n#{rows.join("\n")}\n</table>"
+  end
+
+  def description_html
+    adf = fields["description"]
+    return "<p><em>(no description)</em></p>" if adf.nil?
+
+    html = converter.convert(adf)
+    converter.warnings.each { |message| $stderr.puts "#{key}: #{message}" }
+    html
+  end
+
+  def converter = @converter ||= Adf2Html.new
+
+  def h(text) = converter.h(text)
+end
+
+class Jira2Html < Jira2Md
+  PROGRAM   = "jira2html"
+  EXTENSION = ".html"
+
+  def render(issue) = HtmlRenderer.new(issue, site: site_for(issue)).render
+end
+
+if __FILE__ == $PROGRAM_NAME
+  options, paths = Jira2Html.parse_options(ARGV)
+  Jira2Html.new(**options).run(paths)
+end

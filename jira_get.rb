@@ -389,9 +389,10 @@ def versioned_fields
   (@issue["versionedRepresentations"] || {}).transform_values { |v| v.is_a?(Hash) ? v.values.last : v }
 end
 
-  def metadata_table
-    rows = {
-      "Ticket"   => "[#{key}](#{@site}/browse/#{key})",
+  # Label => value for the details table, without the fields that are empty.
+  def metadata
+    {
+      "Ticket"   => key,
       "Type"     => dig_name("issuetype"),
       "Status"   => dig_name("status"),
       "Priority" => dig_name("priority"),
@@ -403,7 +404,12 @@ end
       "Parent"   => fields.dig("parent", "key"),
       "Resolution" => dig_name("resolution")
     }.reject { |_, v| v.nil? || v.to_s.empty? }
+  end
 
+  def ticket_url = "#{@site}/browse/#{key}"
+
+  def metadata_table
+    rows  = metadata.merge("Ticket" => "[#{key}](#{ticket_url})")
     lines = ["| Field | Value |", "| --- | --- |"]
     rows.each { |label, value| lines << "| #{label} | #{value} |" }
     lines.join("\n")
