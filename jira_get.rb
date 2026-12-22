@@ -57,6 +57,7 @@ require "json"
 require "net/http"
 require "optparse"
 require "uri"
+require_relative "adf2md"
 
 include DebugMe
 
@@ -358,7 +359,7 @@ class JiraGet
 end
 
 # Renders one Jira issue (as returned by /rest/api/3/issue) to markdown,
-# converting the ADF (Atlassian Document Format) description body.
+# converting the ADF (Atlassian Document Format) description with adf2md.rb.
 class MarkdownRenderer
   def initialize(issue, site:)
     @issue = issue
@@ -416,81 +417,10 @@ end
     adf = fields["description"]
     return "_(no description)_" if adf.nil?
 
-    adf_to_markdown(adf).strip
-  end
-
-  # --- ADF conversion -------------------------------------------------------
-
-  def adf_to_markdown(node, depth = 0)
-    return node.map { |child| adf_to_markdown(child, depth) }.join if node.is_a?(Array)
-
-    content = -> { adf_to_markdown(node["content"] || [], depth) }
-    case node["type"]
-    when "doc"         then content.call
-    when "paragraph"   then "#{inline(node)}\n\n"
-    when "heading"     then "#{"#" * node.dig("attrs", "level").to_i.clamp(1, 6)} #{inline(node)}\n\n"
-    when "bulletList"  then "#{list_items(node, depth) { "-" }}\n"
-    when "orderedList" then "#{list_items(node, depth) { |i| "#{i + 1}." }}\n"
-    when "blockquote"  then "#{content.call.strip.lines.map { |l| "> #{l}" }.join}\n\n"
-    when "codeBlock"   then "```#{node.dig("attrs", "language")}\n#{inline(node)}\n```\n\n"
-    when "rule"        then "---\n\n"
-    when "table"       then "#{table(node)}\n"
-    when "mediaGroup", "mediaSingle" then "_(attached media)_\n\n"
-    else content.call
-    end
-  end
-
-  def list_items(node, depth)
-    items = (node["content"] || []).each_with_index.map do |item, index|
-      marker = yield(index)
-      body = adf_to_markdown(item["content"] || [], depth + 1).strip
-      indented = body.lines.map.with_index { |line, n| n.zero? ? line : "#{" " * (marker.length + 1)}#{line}" }.join
-      "#{"  " * depth}#{marker} #{indented}"
-    end
-    "#{items.join("\n")}\n"
-  end
-
-  def table(node)
-    rows = (node["content"] || []).map do |row|
-      cells = (row["content"] || []).map { |cell| adf_to_markdown(cell["content"] || []).strip.gsub("\n", " ") }
-      "| #{cells.join(" | ")} |"
-    end
-    return "" if rows.empty?
-
-    header_width = (node.dig("content", 0, "content") || []).size
-    rows.insert(1, "|#{" --- |" * header_width}")
-    "#{rows.join("\n")}\n"
-  end
-
-  # Renders the inline (text-level) content of a block node.
-  def inline(node)
-    (node["content"] || []).map { |child| inline_node(child) }.join
-  end
-
-  def inline_node(node)
-    case node["type"]
-    when "text"        then apply_marks(node["text"].to_s, node["marks"] || [])
-    when "hardBreak"   then "  \n"
-    when "mention"     then "@#{node.dig("attrs", "text") || node.dig("attrs", "displayName")}"
-    when "emoji"       then node.dig("attrs", "shortName").to_s
-    when "inlineCard"  then url = node.dig("attrs", "url").to_s; "[#{url}](#{url})"
-    when "status"      then "`#{node.dig("attrs", "text")}`"
-    when "date"        then Time.at(node.dig("attrs", "timestamp").to_i / 1000).strftime("%Y-%m-%d")
-    else inline(node)
-    end
-  end
-
-  def apply_marks(text, marks)
-    marks.reduce(text) do |wrapped, mark|
-      case mark["type"]
-      when "strong"    then "**#{wrapped}**"
-      when "em"        then "_#{wrapped}_"
-      when "code"      then "`#{wrapped}`"
-      when "strike"    then "~~#{wrapped}~~"
-      when "link"      then "[#{wrapped}](#{mark.dig("attrs", "href")})"
-      else wrapped
-      end
-    end
+    converter = Adf2Md.new
+    markdown  = converter.convert(adf)
+    converter.warnings.each { |message| $stderr.puts "#{key}: #{message}" }
+    markdown
   end
 end
 
